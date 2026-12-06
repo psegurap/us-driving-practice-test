@@ -3,300 +3,350 @@
         "name": "Alabama",
         "file": "AL.json",
         "abbreviation": "al",
-        "slug": "alabama"
+        "slug": "alabama",
+        "paid_available": false
     },
     "alaska": {
         "name": "Alaska",
         "file": "AK.json",
         "abbreviation": "ak",
-        "slug": "alaska"
+        "slug": "alaska",
+        "paid_available": false
     },
     "arizona": {
         "name": "Arizona",
         "file": "AZ.json",
         "abbreviation": "az",
-        "slug": "arizona"
+        "slug": "arizona",
+        "paid_available": true
     },
     "arkansas": {
         "name": "Arkansas",
         "file": "AR.json",
         "abbreviation": "ar",
-        "slug": "arkansas"
+        "slug": "arkansas",
+        "paid_available": false
     },
     "california": {
         "name": "California",
         "file": "CA.json",
         "abbreviation": "ca",
-        "slug": "california"
+        "slug": "california",
+        "paid_available": true
     },
     "colorado": {
         "name": "Colorado",
         "file": "CO.json",
         "abbreviation": "co",
-        "slug": "colorado"
+        "slug": "colorado",
+        "paid_available": false
     },
     "connecticut": {
         "name": "Connecticut",
         "file": "CT.json",
         "abbreviation": "ct",
-        "slug": "connecticut"
+        "slug": "connecticut",
+        "paid_available": false
     },
     "delaware": {
         "name": "Delaware",
         "file": "DE.json",
         "abbreviation": "de",
-        "slug": "delaware"
+        "slug": "delaware",
+        "paid_available": false
     },
     "district-of-columbia": {
         "name": "District of Columbia",
         "file": "DC.json",
         "abbreviation": "dc",
-        "slug": "district-of-columbia"
+        "slug": "district-of-columbia",
+        "paid_available": false
     },
     "florida": {
         "name": "Florida",
         "file": "FL.json",
         "abbreviation": "fl",
-        "slug": "florida"
+        "slug": "florida",
+        "paid_available": false
     },
     "georgia": {
         "name": "Georgia",
         "file": "GA.json",
         "abbreviation": "ga",
-        "slug": "georgia"
+        "slug": "georgia",
+        "paid_available": false
     },
     "hawaii": {
         "name": "Hawaii",
         "file": "HI.json",
         "abbreviation": "hi",
-        "slug": "hawaii"
+        "slug": "hawaii",
+        "paid_available": false
     },
     "idaho": {
         "name": "Idaho",
         "file": "ID.json",
         "abbreviation": "id",
-        "slug": "idaho"
+        "slug": "idaho",
+        "paid_available": false
     },
     "illinois": {
         "name": "Illinois",
         "file": "IL.json",
         "abbreviation": "il",
-        "slug": "illinois"
+        "slug": "illinois",
+        "paid_available": false
     },
     "indiana": {
         "name": "Indiana",
         "file": "IN.json",
         "abbreviation": "in",
-        "slug": "indiana"
+        "slug": "indiana",
+        "paid_available": false
     },
     "iowa": {
         "name": "Iowa",
         "file": "IA.json",
         "abbreviation": "ia",
-        "slug": "iowa"
+        "slug": "iowa",
+        "paid_available": false
     },
     "kansas": {
         "name": "Kansas",
         "file": "KS.json",
         "abbreviation": "ks",
-        "slug": "kansas"
+        "slug": "kansas",
+        "paid_available": false
     },
     "kentucky": {
         "name": "Kentucky",
         "file": "KY.json",
         "abbreviation": "ky",
-        "slug": "kentucky"
+        "slug": "kentucky",
+        "paid_available": false
     },
     "louisiana": {
         "name": "Louisiana",
         "file": "LA.json",
         "abbreviation": "la",
-        "slug": "louisiana"
+        "slug": "louisiana",
+        "paid_available": false
     },
     "maine": {
         "name": "Maine",
         "file": "ME.json",
         "abbreviation": "me",
-        "slug": "maine"
+        "slug": "maine",
+        "paid_available": false
     },
     "maryland": {
         "name": "Maryland",
         "file": "MD.json",
         "abbreviation": "md",
-        "slug": "maryland"
+        "slug": "maryland",
+        "paid_available": false
     },
     "massachusetts": {
         "name": "Massachusetts",
         "file": "MA.json",
         "abbreviation": "ma",
-        "slug": "massachusetts"
+        "slug": "massachusetts",
+        "paid_available": false
     },
     "michigan": {
         "name": "Michigan",
         "file": "MI.json",
         "abbreviation": "mi",
-        "slug": "michigan"
+        "slug": "michigan",
+        "paid_available": false
     },
     "minnesota": {
         "name": "Minnesota",
         "file": "MN.json",
         "abbreviation": "mn",
-        "slug": "minnesota"
+        "slug": "minnesota",
+        "paid_available": false
     },
     "mississippi": {
         "name": "Mississippi",
         "file": "MS.json",
         "abbreviation": "ms",
-        "slug": "mississippi"
+        "slug": "mississippi",
+        "paid_available": false
     },
     "missouri": {
         "name": "Missouri",
         "file": "MO.json",
         "abbreviation": "mo",
-        "slug": "missouri"
+        "slug": "missouri",
+        "paid_available": false
     },
     "montana": {
         "name": "Montana",
         "file": "MT.json",
         "abbreviation": "mt",
-        "slug": "montana"
+        "slug": "montana",
+        "paid_available": false
     },
     "nebraska": {
         "name": "Nebraska",
         "file": "NE.json",
         "abbreviation": "ne",
-        "slug": "nebraska"
+        "slug": "nebraska",
+        "paid_available": false
     },
     "nevada": {
         "name": "Nevada",
         "file": "NV.json",
         "abbreviation": "nv",
-        "slug": "nevada"
+        "slug": "nevada",
+        "paid_available": false
     },
     "new-hampshire": {
         "name": "New Hampshire",
         "file": "NH.json",
         "abbreviation": "nh",
-        "slug": "new-hampshire"
+        "slug": "new-hampshire",
+        "paid_available": false
     },
     "new-jersey": {
         "name": "New Jersey",
         "file": "NJ.json",
         "abbreviation": "nj",
-        "slug": "new-jersey"
+        "slug": "new-jersey",
+        "paid_available": false
     },
     "new-mexico": {
         "name": "New Mexico",
         "file": "NM.json",
         "abbreviation": "nm",
-        "slug": "new-mexico"
+        "slug": "new-mexico",
+        "paid_available": false
     },
     "new-york": {
         "name": "New York",
         "file": "NY.json",
         "abbreviation": "ny",
-        "slug": "new-york"
+        "slug": "new-york",
+        "paid_available": false
     },
     "north-carolina": {
         "name": "North Carolina",
         "file": "NC.json",
         "abbreviation": "nc",
-        "slug": "north-carolina"
+        "slug": "north-carolina",
+        "paid_available": false
     },
     "north-dakota": {
         "name": "North Dakota",
         "file": "ND.json",
         "abbreviation": "nd",
-        "slug": "north-dakota"
+        "slug": "north-dakota",
+        "paid_available": false
     },
     "ohio": {
         "name": "Ohio",
         "file": "OH.json",
         "abbreviation": "oh",
-        "slug": "ohio"
+        "slug": "ohio",
+        "paid_available": false
     },
     "oklahoma": {
         "name": "Oklahoma",
         "file": "OK.json",
         "abbreviation": "ok",
-        "slug": "oklahoma"
+        "slug": "oklahoma",
+        "paid_available": false
     },
     "oregon": {
         "name": "Oregon",
         "file": "OR.json",
         "abbreviation": "or",
-        "slug": "oregon"
+        "slug": "oregon",
+        "paid_available": false
     },
     "pennsylvania": {
         "name": "Pennsylvania",
         "file": "PA.json",
         "abbreviation": "pa",
-        "slug": "pennsylvania"
+        "slug": "pennsylvania",
+        "paid_available": false
     },
     "rhode-island": {
         "name": "Rhode Island",
         "file": "RI.json",
         "abbreviation": "ri",
-        "slug": "rhode-island"
+        "slug": "rhode-island",
+        "paid_available": false
     },
     "south-carolina": {
         "name": "South Carolina",
         "file": "SC.json",
         "abbreviation": "sc",
-        "slug": "south-carolina"
+        "slug": "south-carolina",
+        "paid_available": false
     },
     "south-dakota": {
         "name": "South Dakota",
         "file": "SD.json",
         "abbreviation": "sd",
-        "slug": "south-dakota"
+        "slug": "south-dakota",
+        "paid_available": false
     },
     "tennessee": {
         "name": "Tennessee",
         "file": "TN.json",
         "abbreviation": "tn",
-        "slug": "tennessee"
+        "slug": "tennessee",
+        "paid_available": false
     },
     "texas": {
         "name": "Texas",
         "file": "TX.json",
         "abbreviation": "tx",
-        "slug": "texas"
+        "slug": "texas",
+        "paid_available": false
     },
     "utah": {
         "name": "Utah",
         "file": "UT.json",
         "abbreviation": "ut",
-        "slug": "utah"
+        "slug": "utah",
+        "paid_available": false
     },
     "virginia": {
         "name": "Virginia",
         "file": "VA.json",
         "abbreviation": "va",
-        "slug": "virginia"
+        "slug": "virginia",
+        "paid_available": false
     },
     "washington": {
         "name": "Washington",
         "file": "WA.json",
         "abbreviation": "wa",
-        "slug": "washington"
+        "slug": "washington",
+        "paid_available": false
     },
     "west-virginia": {
         "name": "West Virginia",
         "file": "WV.json",
         "abbreviation": "wv",
-        "slug": "west-virginia"
+        "slug": "west-virginia",
+        "paid_available": false
     },
     "wisconsin": {
         "name": "Wisconsin",
         "file": "WI.json",
         "abbreviation": "wi",
-        "slug": "wisconsin"
+        "slug": "wisconsin",
+        "paid_available": false
     },
     "wyoming": {
         "name": "Wyoming",
         "file": "WY.json",
         "abbreviation": "wy",
-        "slug": "wyoming"
+        "slug": "wyoming",
+        "paid_available": false
     }
 }

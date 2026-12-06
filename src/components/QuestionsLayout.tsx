@@ -3,7 +3,8 @@ import getQuestions from "@/components/getQuestions";
 import { CheckCircleIcon } from "@heroicons/react/24/solid";
 import { useState, useEffect, useTransition, ChangeEvent } from "react";
 import { Dialog, DialogBackdrop, DialogPanel } from "@headlessui/react";
-import { QuestionType, EstadoType } from "@/types";
+import { QuestionType, EstadoType, ModalsProductType } from "@/types";
+import NotificationAndProduct from "./stripe/NotificationAndProduct";
 
 export default function QuestionsLayout({
     estado,
@@ -14,8 +15,13 @@ export default function QuestionsLayout({
 }) {
     const [isPending, startTransition] = useTransition();
     const [questions, setQuestions] = useState<Array<QuestionType>>([]);
-    const [donePlaying, setDonePlaying] = useState<boolean>(false);
+    const [donePlaying, setDonePlaying] = useState<boolean>(true);
+    // const [donePlaying, setDonePlaying] = useState<boolean>(false);
     const [areResultsPending, setAreResultsPending] = useState<boolean>(false);
+    const [showOverlays, setShowOverlays] = useState<ModalsProductType>({
+        showNotification: false,
+        showProduct: true,
+    });
 
     useEffect(() => {
         startTransition(async () => {
@@ -79,7 +85,19 @@ export default function QuestionsLayout({
                         areResultsPending={areResultsPending}
                         setAreResultsPending={setAreResultsPending}
                     />
-                    {donePlaying ? <ResultsBanner questions={questions} /> : ""}
+                    {donePlaying && estado.paid_available ?  <NotificationAndProduct
+                            estado={estado}
+                            showOverlays={showOverlays}
+                            updateOverlays={setShowOverlays}
+                        /> : donePlaying && <ResultsBanner questions={questions} />}
+                    {/* {donePlaying && (
+                        // <ResultsBanner questions={questions} />}
+                        <NotificationAndProduct
+                            estado={estado}
+                            showOverlays={showOverlays}
+                            updateOverlays={setShowOverlays}
+                        />
+                    )} */}
                 </div>
             </div>
         </div>

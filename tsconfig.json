@@ -23,6 +23,7 @@
       "@/styles/*": ["./src/styles/*"],
       "@/components/*": ["./src/components/*"],
       "@/jsons/*": ["./src/jsons/*"],
+      "@/lib":  ["../src/lib/*"],
       "@/media/*": ["./src/media/*"],
       "@/api/*": ["./src/app/api/*"],
       "@/email/*": ["./src/email/*"],
