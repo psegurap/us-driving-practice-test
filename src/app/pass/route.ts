@@ -25,7 +25,7 @@ export async function GET(req: NextRequest) {
     const remainingSeconds = Math.max(0, payload.exp - now);
 
     // Redirect the buyer directly to their purchased state's route (e.g., `/california?pass=active`)
-    const targetPath = `/${payload.state.slug}?pass=active`;
+    const targetPath = `/estado/${payload.state.slug}/prueba/?pass=active`;
     const response = NextResponse.redirect(new URL(targetPath, appUrl));
 
     // Set the `dmv_pass` cookie:

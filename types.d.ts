@@ -9,10 +9,16 @@ type Props = {
     searchParams: { [key: string]: string | string[] | undefined };
 };
 
-type QuestionType = {
-    id: number;
+export type QuestionType = {
+    id: string;
     pregunta: string;
-    opciones: string[];
+    opciones: Record<
+        string,
+        {
+            opcion: string;
+            explicacion: string;
+        }
+    >;
     respuesta_correcta: string;
     respuesta_usuario: string | null;
 };

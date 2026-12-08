@@ -15,8 +15,7 @@ export default function QuestionsLayout({
 }) {
     const [isPending, startTransition] = useTransition();
     const [questions, setQuestions] = useState<Array<QuestionType>>([]);
-    const [donePlaying, setDonePlaying] = useState<boolean>(true);
-    // const [donePlaying, setDonePlaying] = useState<boolean>(false);
+    const [donePlaying, setDonePlaying] = useState<boolean>(false);
     const [areResultsPending, setAreResultsPending] = useState<boolean>(false);
     const [showOverlays, setShowOverlays] = useState<ModalsProductType>({
         showNotification: false,
@@ -85,19 +84,15 @@ export default function QuestionsLayout({
                         areResultsPending={areResultsPending}
                         setAreResultsPending={setAreResultsPending}
                     />
-                    {donePlaying && estado.paid_available ?  <NotificationAndProduct
-                            estado={estado}
-                            showOverlays={showOverlays}
-                            updateOverlays={setShowOverlays}
-                        /> : donePlaying && <ResultsBanner questions={questions} />}
-                    {/* {donePlaying && (
-                        // <ResultsBanner questions={questions} />}
+                    {donePlaying && estado.paid_available ? (
                         <NotificationAndProduct
                             estado={estado}
                             showOverlays={showOverlays}
                             updateOverlays={setShowOverlays}
                         />
-                    )} */}
+                    ) : (
+                        donePlaying && <ResultsBanner questions={questions} />
+                    )}
                 </div>
             </div>
         </div>
@@ -106,24 +101,15 @@ export default function QuestionsLayout({
 
 function getFilteredQuestions(questions: QuestionType[], amount: number) {
     // Get a set of questions based on the amount requested.
-    const questions_filtered: QuestionType[] = shuffleArray(questions).slice(
-        0,
-        amount,
-    );
-
-    const ids: number[] = Array.from(
-        { length: questions_filtered.length },
-        (_, i) => i + 1,
-    );
-
-    questions_filtered.map((question: QuestionType, index: number) => {
-        question.id = ids[index];
-        question.respuesta_usuario = "";
-        question.opciones = shuffleArray(question.opciones);
-        return question;
-    });
-
-    return questions_filtered;
+    return shuffleArray(questions)
+        .slice(0, amount)
+        .map((question: QuestionType, index: number) => {
+            question.respuesta_usuario = "";
+            question.opciones = Object.fromEntries(
+                shuffleArray(Object.entries(question.opciones)),
+            );
+            return question;
+        });
 }
 
 function QuestionsList({
@@ -203,11 +189,11 @@ function EachQuestion({
                     role="list"
                     className="grid grid-cols-1 gap-y-4 sm:grid-cols-2 sm:gap-x-4 content-stretch"
                 >
-                    {question.opciones.map((option) => (
+                    {Object.entries(question.opciones).map(([key, opcion]) => (
                         <QuestionOption
-                            key={question.id + option}
+                            key={question.id + key}
                             question={question}
-                            option={option}
+                            option={{ key, opcion: opcion.opcion }}
                             donePlaying={donePlaying}
                         />
                     ))}
@@ -222,7 +208,7 @@ function QuestionOption({
     question,
     donePlaying,
 }: {
-    option: string;
+    option: { key: string; opcion: string };
     question: QuestionType;
     donePlaying: boolean;
 }) {
@@ -238,20 +224,20 @@ function QuestionOption({
 
         // if no answer provided, highlight the correct answer
         if (question.respuesta_usuario == "") {
-            if (question.respuesta_correcta == option) {
+            if (question.respuesta_correcta == option.key) {
                 classes = good_answer_style;
             }
             // if answer provided, play with the green and red
         } else {
             // play with the selected option to confirm if the answer was correct or not
-            if (question.respuesta_usuario == option) {
+            if (question.respuesta_usuario == option.key) {
                 classes =
-                    question.respuesta_correcta == option
+                    question.respuesta_correcta == option.key
                         ? good_answer_style
                         : bad_answer_style;
             } else {
                 classes =
-                    question.respuesta_correcta == option
+                    question.respuesta_correcta == option.key
                         ? good_answer_style
                         : initial_color;
             }
@@ -264,12 +250,12 @@ function QuestionOption({
     return (
         <li className="h-full">
             <label
-                aria-label={option}
+                aria-label={option.key}
                 className={`${classes} group relative h-full flex hover:brightness-98 rounded-lg border border-gray-300 p-4 has-checked:outline-2 has-checked:-outline-offset-2 has-checked:outline-cyan-600 has-focus-visible:outline-3 has-focus-visible:-outline-offset-1 dark:border-white/10 `}
             >
                 <input
                     name={question.pregunta}
-                    data-answer={option}
+                    data-answer={option.key}
                     data-id={question.id}
                     disabled={donePlaying}
                     type="radio"
@@ -277,7 +263,7 @@ function QuestionOption({
                 />
                 <div className="flex-1">
                     <span className="block text-sm text-base font-medium">
-                        {option}
+                        {option.opcion}
                     </span>
                 </div>
                 <CheckCircleIcon

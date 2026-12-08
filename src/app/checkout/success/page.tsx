@@ -38,7 +38,6 @@ export default async function SuccessPage({ searchParams }: PageProps) {
         // Invalid or non-existent session ID throws an error in Stripe SDK
         redirect("/");
     }
-    console.log(session);
 
     // `status === "complete"` means checkout finished; `payment_status === "paid"`
     // confirms funds were actually collected. Both are required.

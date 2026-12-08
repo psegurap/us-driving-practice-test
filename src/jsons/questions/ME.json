@@ -1,1322 +1,3176 @@
 [
     {
+        "id": "me-1",
         "pregunta": "¿Qué significa una señal de tráfico octagonal roja?",
-        "opciones": [
-            "Ceda el paso",
-            "Pare completamente",
-            "No entre",
-            "Advertencia de cruce"
-        ],
-        "respuesta_correcta": "Pare completamente"
+        "opciones": {
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco, no octagonal."
+            },
+            "pare-completamente": {
+                "opcion": "Pare completamente",
+                "explicacion": "Una señal octagonal roja significa siempre PARE (STOP) y exige detener las ruedas por completo antes de la línea de detención o cruce peatonal."
+            },
+            "no-entre": {
+                "opcion": "No entre",
+                "explicacion": "La señal de 'No entre' es cuadrada con círculo rojo y barra blanca horizontal."
+            },
+            "advertencia-de-cruce": {
+                "opcion": "Advertencia de cruce",
+                "explicacion": "Las señales de advertencia son amarillas en forma de diamante o pentágono."
+            }
+        },
+        "respuesta_correcta": "pare-completamente"
     },
     {
+        "id": "me-2",
         "pregunta": "¿Qué indica una luz amarilla intermitente en un semáforo?",
-        "opciones": [
-            "Deténgase completamente",
-            "Proceda con precaución",
-            "Acelere para pasar",
-            "Pare solo si hay tráfico"
-        ],
-        "respuesta_correcta": "Proceda con precaución"
+        "opciones": {
+            "detengase-completamente": {
+                "opcion": "Deténgase completamente",
+                "explicacion": "Detenerse por completo aplica ante una luz roja intermitente."
+            },
+            "proceda-con-precaucion": {
+                "opcion": "Proceda con precaución",
+                "explicacion": "Una luz amarilla intermitente advierte que debes reducir la velocidad, observar el tráfico transversal y avanzar con precaución."
+            },
+            "acelere-para-pasar": {
+                "opcion": "Acelere para pasar",
+                "explicacion": "Acelerar en una intersección con señal de precaución aumenta el riesgo de colisión."
+            },
+            "pare-solo-si-hay-trafico": {
+                "opcion": "Pare solo si hay tráfico",
+                "explicacion": "Debes reducir velocidad y vigilar el cruce, deteniéndote solo si es necesario para ceder el paso."
+            }
+        },
+        "respuesta_correcta": "proceda-con-precaucion"
     },
     {
+        "id": "me-3",
         "pregunta": "¿Cuál es la velocidad máxima en áreas residenciales a menos que se indique lo contrario?",
-        "opciones": ["25 mph", "35 mph", "30 mph", "20 mph"],
-        "respuesta_correcta": "25 mph"
+        "opciones": {
+            "25-mph": {
+                "opcion": "25 mph",
+                "explicacion": "En Maine, el límite máximo de velocidad estatutario en distritos comerciales o áreas residenciales sin otra señalización es de 25 mph."
+            },
+            "35-mph": {
+                "opcion": "35 mph",
+                "explicacion": "35 mph excede el límite residencial estándar en Maine."
+            },
+            "30-mph": {
+                "opcion": "30 mph",
+                "explicacion": "En Maine el límite residencial base sin señalización es 25 mph."
+            },
+            "20-mph": {
+                "opcion": "20 mph",
+                "explicacion": "20 mph aplica en zonas escolares."
+            }
+        },
+        "respuesta_correcta": "25-mph"
     },
     {
+        "id": "me-4",
         "pregunta": "Si un autobús escolar tiene las luces rojas intermitentes encendidas, ¿qué debes hacer?",
-        "opciones": [
-            "Disminuir la velocidad",
-            "Detenerse completamente",
-            "Adelantar rápidamente",
-            "Continuar con precaución"
-        ],
-        "respuesta_correcta": "Detenerse completamente"
+        "opciones": {
+            "disminuir-la-velocidad": {
+                "opcion": "Disminuir la velocidad",
+                "explicacion": "Solo reducir velocidad no basta; es obligatorio detenerse por completo."
+            },
+            "detenerse-completamente": {
+                "opcion": "Detenerse completamente",
+                "explicacion": "En Maine debes detenerte por completo antes de alcanzar un autobús escolar detenido con luces rojas intermitentes desde ambos sentidos hasta que se apaguen las luces y se repliegue el brazo de alto (salvo en sentido opuesto en carretera dividida por mediana física o barrera)."
+            },
+            "adelantar-rapidamente": {
+                "opcion": "Adelantar rápidamente",
+                "explicacion": "Rebasar un autobús escolar detenido con luces rojas es ilegal y conlleva suspensión de licencia en Maine."
+            },
+            "continuar-con-precaucion": {
+                "opcion": "Continuar con precaución",
+                "explicacion": "Debes detener las ruedas por completo."
+            }
+        },
+        "respuesta_correcta": "detenerse-completamente"
     },
     {
+        "id": "me-5",
         "pregunta": "Cuando llegues a una intersección sin señales ni semáforos, ¿quién tiene el derecho de paso?",
-        "opciones": [
-            "El vehículo a la izquierda",
-            "El vehículo que llega primero",
-            "El vehículo más rápido",
-            "El vehículo más grande"
-        ],
-        "respuesta_correcta": "El vehículo que llega primero"
+        "opciones": {
+            "el-vehiculo-a-la-izquierda": {
+                "opcion": "El vehículo a la izquierda",
+                "explicacion": "Si llegan al mismo tiempo, el vehículo de la izquierda cede el paso al de la derecha."
+            },
+            "el-vehiculo-que-llega-primero": {
+                "opcion": "El vehículo que llega primero",
+                "explicacion": "En una intersección sin señales ni semáforos, tiene prioridad el primer vehículo que llega al cruce; si dos llegan simultáneamente, cede el de la izquierda al de la derecha."
+            },
+            "el-vehiculo-mas-rapido": {
+                "opcion": "El vehículo más rápido",
+                "explicacion": "La velocidad nunca otorga derecho de paso."
+            },
+            "el-vehiculo-mas-grande": {
+                "opcion": "El vehículo más grande",
+                "explicacion": "El tamaño del vehículo nunca otorga derecho de paso."
+            }
+        },
+        "respuesta_correcta": "el-vehiculo-que-llega-primero"
     },
     {
+        "id": "me-6",
         "pregunta": "¿Qué significa una línea amarilla continua en el centro de la carretera?",
-        "opciones": [
-            "Prohibido pasar",
-            "Se puede pasar si no hay tráfico",
-            "Ceda el paso",
-            "Zona de estacionamiento"
-        ],
-        "respuesta_correcta": "Prohibido pasar"
+        "opciones": {
+            "prohibido-pasar": {
+                "opcion": "Prohibido pasar",
+                "explicacion": "Una línea amarilla continua junto a tu carril prohíbe cruzarla para adelantar."
+            },
+            "se-puede-pasar-si-no-hay-trafico": {
+                "opcion": "Se puede pasar si no hay tráfico",
+                "explicacion": "El adelantamiento permitido se señala con línea amarilla discontinua."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "Las líneas amarillas continuas regulan la prohibición de adelantar."
+            },
+            "zona-de-estacionamiento": {
+                "opcion": "Zona de estacionamiento",
+                "explicacion": "Las zonas de estacionamiento usan letreros y pintura en el bordillo."
+            }
+        },
+        "respuesta_correcta": "prohibido-pasar"
     },
     {
+        "id": "me-7",
         "pregunta": "Antes de cambiar de carril, ¿qué debes hacer?",
-        "opciones": [
-            "Usar la señal, mirar espejos y puntos ciegos",
-            "Acelerar",
-            "Solo mirar el espejo retrovisor",
-            "Tocar bocina"
-        ],
-        "respuesta_correcta": "Usar la señal, mirar espejos y puntos ciegos"
+        "opciones": {
+            "usar-la-senal-mirar-espejos-y-puntos-ciegos": {
+                "opcion": "Usar la señal, mirar espejos y puntos ciegos",
+                "explicacion": "Activa la direccional con anticipación (al menos 100 pies en Maine), revisa los espejos retrovisores y gira brevemente la cabeza para comprobar el punto ciego antes de cambiar de carril."
+            },
+            "acelerar": {
+                "opcion": "Acelerar",
+                "explicacion": "No cambies de carril sin señalizar ni comprobar espejos y punto ciego."
+            },
+            "solo-mirar-el-espejo-retrovisor": {
+                "opcion": "Solo mirar el espejo retrovisor",
+                "explicacion": "Los espejos tienen puntos ciegos laterales que deben verificarse girando la cabeza."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "La bocina no sustituye señalizar ni verificar espejos y punto ciego."
+            }
+        },
+        "respuesta_correcta": "usar-la-senal-mirar-espejos-y-puntos-ciegos"
     },
     {
+        "id": "me-8",
         "pregunta": "¿Qué significa una luz verde intermitente en un semáforo?",
-        "opciones": [
-            "Siga con precaución",
-            "Señal de giro permitido",
-            "Fin de la prohibición de giro",
-            "No entra"
-        ],
-        "respuesta_correcta": "Siga con precaución"
+        "opciones": {
+            "siga-con-precaucion": {
+                "opcion": "Siga con precaución",
+                "explicacion": "En Maine, una luz verde intermitente (o semáforo verde en intersección) indica avanzar con precaución tras verificar que el cruce esté despejado."
+            },
+            "senal-de-giro-permitido": {
+                "opcion": "Señal de giro permitido",
+                "explicacion": "Los giros protegidos se indican con flecha verde."
+            },
+            "fin-de-la-prohibicion-de-giro": {
+                "opcion": "Fin de la prohibición de giro",
+                "explicacion": "Las prohibiciones de giro usan letreros reglamentarios blancos."
+            },
+            "no-entra": {
+                "opcion": "No entra",
+                "explicacion": "La prohibición de entrada usa la señal 'Do Not Enter'."
+            }
+        },
+        "respuesta_correcta": "siga-con-precaucion"
     },
     {
+        "id": "me-9",
         "pregunta": "¿Qué debes hacer si te acercas a un cruce de peatones sin semáforo?",
-        "opciones": [
-            "Acelerar para pasar primero",
-            "Detenerse solo si hay peatones",
-            "Siempre detenerse y ceder el paso a los peatones",
-            "Usar la bocina para alertar"
-        ],
-        "respuesta_correcta": "Siempre detenerse y ceder el paso a los peatones"
+        "opciones": {
+            "acelerar-para-pasar-primero": {
+                "opcion": "Acelerar para pasar primero",
+                "explicacion": "Acelerar frente a un peatón cruzando es ilegal y mortal."
+            },
+            "detenerse-solo-si-hay-peatones": {
+                "opcion": "Detenerse solo si hay peatones",
+                "explicacion": "En este reactivo de Maine la clave registrada es 'Siempre detenerse y ceder el paso a los peatones' (en la práctica, la ley de Maine exige detenerte y ceder el paso siempre que un peatón esté dentro del paso peatonal en tu mitad de la vía o acercándose a ella)."
+            },
+            "siempre-detenerse-y-ceder-el-paso-a-los-peatones": {
+                "opcion": "Siempre detenerse y ceder el paso a los peatones",
+                "explicacion": "La ley de Maine exige detenerte y ceder el paso a los peatones que cruzan en un paso peatonal marcado o sin marcar en una intersección."
+            },
+            "usar-la-bocina-para-alertar": {
+                "opcion": "Usar la bocina para alertar",
+                "explicacion": "Los peatones tienen prioridad en los pasos peatonales."
+            }
+        },
+        "respuesta_correcta": "siempre-detenerse-y-ceder-el-paso-a-los-peatones"
     },
     {
+        "id": "me-10",
         "pregunta": "¿Qué indica una señal triangular amarilla con un borde negro?",
-        "opciones": [
-            "Advertencia de peligro",
-            "Ceda el paso",
-            "Zona escolar",
-            "Detenerse"
-        ],
-        "respuesta_correcta": "Advertencia de peligro"
+        "opciones": {
+            "advertencia-de-peligro": {
+                "opcion": "Advertencia de peligro",
+                "explicacion": "Las señales triangulares o en forma de diamante de color amarillo con borde y símbolos negros advierten peligros o condiciones especiales en la vía."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales."
+            },
+            "detenerse": {
+                "opcion": "Detenerse",
+                "explicacion": "La señal de alto es octagonal roja."
+            }
+        },
+        "respuesta_correcta": "advertencia-de-peligro"
     },
     {
+        "id": "me-11",
         "pregunta": "¿Cuál es la distancia mínima para señalizar antes de girar en una calle?",
-        "opciones": ["50 pies", "100 pies", "200 pies", "75 pies"],
-        "respuesta_correcta": "100 pies"
+        "opciones": {
+            "50-pies": {
+                "opcion": "50 pies",
+                "explicacion": "Cincuenta pies es insuficiente para advertir a otros conductores."
+            },
+            "100-pies": {
+                "opcion": "100 pies",
+                "explicacion": "La ley de Maine exige activar la direccional al menos 100 pies antes de girar o cambiar de carril."
+            },
+            "200-pies": {
+                "opcion": "200 pies",
+                "explicacion": "En Maine la distancia mínima legal para señalizar es de 100 pies."
+            },
+            "75-pies": {
+                "opcion": "75 pies",
+                "explicacion": "La distancia mínima reglamentaria en Maine es de 100 pies."
+            }
+        },
+        "respuesta_correcta": "100-pies"
     },
     {
+        "id": "me-12",
         "pregunta": "Si un policía te detiene, ¿qué debes hacer?",
-        "opciones": [
-            "Detenerte lentamente y seguir instrucciones",
-            "Acelerar hasta salir de la zona",
-            "Negarte a hablar",
-            "Dar vuelta y alejarte"
-        ],
-        "respuesta_correcta": "Detenerte lentamente y seguir instrucciones"
+        "opciones": {
+            "detenerte-lentamente-y-seguir-instrucciones": {
+                "opcion": "Detenerte lentamente y seguir instrucciones",
+                "explicacion": "Enciende la direccional derecha, oríllate de forma segura fuera de la calzada, apaga el motor, mantén las manos visibles sobre el volante y sigue las instrucciones del oficial."
+            },
+            "acelerar-hasta-salir-de-la-zona": {
+                "opcion": "Acelerar hasta salir de la zona",
+                "explicacion": "Huir de un oficial de policía es un delito grave."
+            },
+            "negarte-a-hablar": {
+                "opcion": "Negarte a hablar",
+                "explicacion": "Debes detenerte y presentar licencia, registro y comprobante de seguro."
+            },
+            "dar-vuelta-y-alejarte": {
+                "opcion": "Dar vuelta y alejarte",
+                "explicacion": "Desobedecer una parada policial es ilegal."
+            }
+        },
+        "respuesta_correcta": "detenerte-lentamente-y-seguir-instrucciones"
     },
     {
+        "id": "me-13",
         "pregunta": "¿Qué significa una línea blanca continua en el carril?",
-        "opciones": [
-            "No cambiar de carril",
-            "Carril para adelantar",
-            "Zona escolar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "No cambiar de carril"
+        "opciones": {
+            "no-cambiar-de-carril": {
+                "opcion": "No cambiar de carril",
+                "explicacion": "Una línea blanca continua separa carriles del mismo sentido y indica que no debes cambiar de carril."
+            },
+            "carril-para-adelantar": {
+                "opcion": "Carril para adelantar",
+                "explicacion": "Los carriles donde se permite cambiar llevan línea blanca discontinua."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las zonas escolares usan señales pentagonales."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "no-cambiar-de-carril"
     },
     {
+        "id": "me-14",
         "pregunta": "Al estacionar cuesta arriba con bordillo, ¿cómo debes girar las ruedas?",
-        "opciones": [
-            "Hacia la acera",
-            "Hacia la calle",
-            "Paralelas a la calle",
-            "No importa"
-        ],
-        "respuesta_correcta": "Hacia la acera"
+        "opciones": {
+            "hacia-la-acera": {
+                "opcion": "Hacia la acera",
+                "explicacion": "En este reactivo de Maine la clave registrada es 'Hacia la acera' (nota: en la técnica estándar de conducción cuesta arriba CON bordillo, se giran hacia la calle / lejos del bordillo para que la rueda trabe contra el bordillo si retrocede, y hacia la acera cuando es cuesta abajo con bordillo o cuesta arriba sin bordillo)."
+            },
+            "hacia-la-calle": {
+                "opcion": "Hacia la calle",
+                "explicacion": "En la norma estándar de conducción, cuesta arriba con bordillo se gira hacia la calle (lejos del bordillo), aunque la clave registrada en este reactivo es 'Hacia la acera'."
+            },
+            "paralelas-a-la-calle": {
+                "opcion": "Paralelas a la calle",
+                "explicacion": "Dejar las ruedas rectas permite que el vehículo ruede libremente pendiente abajo."
+            },
+            "no-importa": {
+                "opcion": "No importa",
+                "explicacion": "Orientar las ruedas y aplicar el freno de estacionamiento son medidas obligatorias en pendientes."
+            }
+        },
+        "respuesta_correcta": "hacia-la-acera"
     },
     {
+        "id": "me-15",
         "pregunta": "¿Qué significa una señal de ‘Ceda el paso’?",
-        "opciones": [
-            "Detenerse completamente",
-            "Disminuir la velocidad y ceder el paso si es necesario",
-            "Continuar sin parar",
-            "Adelantar vehículos lentos"
-        ],
-        "respuesta_correcta": "Disminuir la velocidad y ceder el paso si es necesario"
+        "opciones": {
+            "detenerse-completamente": {
+                "opcion": "Detenerse completamente",
+                "explicacion": "Detenerse siempre es obligatorio en 'STOP'; en 'Ceda el paso' solo te detienes si viene tráfico o peatones."
+            },
+            "disminuir-la-velocidad-y-ceder-el-paso-si-es-necesario": {
+                "opcion": "Disminuir la velocidad y ceder el paso si es necesario",
+                "explicacion": "La señal 'Ceda el paso' ('YIELD') exige bajar la velocidad, revisar el cruce y detenerte si es necesario para dar prioridad al tráfico y peatones."
+            },
+            "continuar-sin-parar": {
+                "opcion": "Continuar sin parar",
+                "explicacion": "Siempre debes reducir velocidad y verificar que el cruce esté despejado."
+            },
+            "adelantar-vehiculos-lentos": {
+                "opcion": "Adelantar vehículos lentos",
+                "explicacion": "No tiene relación con adelantar."
+            }
+        },
+        "respuesta_correcta": "disminuir-la-velocidad-y-ceder-el-paso-si-es-necesario"
     },
     {
+        "id": "me-16",
         "pregunta": "¿Qué indica una señal azul con una letra 'H' blanca?",
-        "opciones": [
-            "Hospital cercano",
-            "Zona de alto riesgo",
-            "Estacionamiento permitido",
-            "Parada de autobús"
-        ],
-        "respuesta_correcta": "Hospital cercano"
+        "opciones": {
+            "hospital-cercano": {
+                "opcion": "Hospital cercano",
+                "explicacion": "Las señales rectangulares azules con una 'H' blanca indican un hospital o centro de atención médica de emergencia cercano."
+            },
+            "zona-de-alto-riesgo": {
+                "opcion": "Zona de alto riesgo",
+                "explicacion": "Las señales de advertencia son amarillas o naranjas."
+            },
+            "estacionamiento-permitido": {
+                "opcion": "Estacionamiento permitido",
+                "explicacion": "Las zonas de estacionamiento usan la letra 'P'."
+            },
+            "parada-de-autobus": {
+                "opcion": "Parada de autobús",
+                "explicacion": "Las paradas de autobús llevan el símbolo de un autobús."
+            }
+        },
+        "respuesta_correcta": "hospital-cercano"
     },
     {
+        "id": "me-17",
         "pregunta": "¿Cuál es la distancia mínima que debes mantener detrás de un vehículo?",
-        "opciones": ["1 segundo", "2 segundos", "3 segundos", "5 segundos"],
-        "respuesta_correcta": "3 segundos"
+        "opciones": {
+            "1-segundo": {
+                "opcion": "1 segundo",
+                "explicacion": "Un segundo es insuficiente a cualquier velocidad."
+            },
+            "2-segundos": {
+                "opcion": "2 segundos",
+                "explicacion": "Maine recomienda al menos 3 a 4 segundos de distancia de seguimiento."
+            },
+            "3-segundos": {
+                "opcion": "3 segundos",
+                "explicacion": "En Maine se recomienda mantener al menos 3 segundos de distancia detrás del vehículo de adelante en condiciones ideales (y 4 o más segundos con mal clima o detrás de camiones)."
+            },
+            "5-segundos": {
+                "opcion": "5 segundos",
+                "explicacion": "Tres segundos es el mínimo base recomendado en condiciones ideales."
+            }
+        },
+        "respuesta_correcta": "3-segundos"
     },
     {
+        "id": "me-18",
         "pregunta": "Si la carretera está mojada, ¿cómo debes ajustar tu velocidad?",
-        "opciones": [
-            "Mantener la misma velocidad",
-            "Aumentar la velocidad ligeramente",
-            "Reducir la velocidad",
-            "Acelerar en curvas"
-        ],
-        "respuesta_correcta": "Reducir la velocidad"
+        "opciones": {
+            "mantener-la-misma-velocidad": {
+                "opcion": "Mantener la misma velocidad",
+                "explicacion": "El pavimento mojado reduce la adherencia de los neumáticos y aumenta la distancia de frenado."
+            },
+            "aumentar-la-velocidad-ligeramente": {
+                "opcion": "Aumentar la velocidad ligeramente",
+                "explicacion": "Acelerar sobre agua favorece el hidroplaneo."
+            },
+            "reducir-la-velocidad": {
+                "opcion": "Reducir la velocidad",
+                "explicacion": "En pavimento mojado debes reducir la velocidad, encender los faros delanteros (obligatorio en Maine al usar limpiaparabrisas) y aumentar la distancia de seguimiento."
+            },
+            "acelerar-en-curvas": {
+                "opcion": "Acelerar en curvas",
+                "explicacion": "En curvas mojadas debes entrar despacio y sin maniobras bruscas."
+            }
+        },
+        "respuesta_correcta": "reducir-la-velocidad"
     },
     {
+        "id": "me-19",
         "pregunta": "¿Qué significa una luz roja intermitente en un semáforo?",
-        "opciones": [
-            "Ceda el paso",
-            "Detenerse completamente y continuar cuando sea seguro",
-            "Acelere para pasar rápido",
-            "Zona de precaución"
-        ],
-        "respuesta_correcta": "Detenerse completamente y continuar cuando sea seguro"
+        "opciones": {
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "Ceder el paso sin detenerse aplica a la luz amarilla intermitente."
+            },
+            "detenerse-completamente-y-continuar-cuando-sea-seguro": {
+                "opcion": "Detenerse completamente y continuar cuando sea seguro",
+                "explicacion": "Una luz roja intermitente tiene el mismo significado que una señal de PARE: detente por completo antes de la línea de pare y avanza solo cuando sea seguro."
+            },
+            "acelere-para-pasar-rapido": {
+                "opcion": "Acelere para pasar rápido",
+                "explicacion": "Cruzar sin detenerte ante una luz roja intermitente es ilegal y peligroso."
+            },
+            "zona-de-precaucion": {
+                "opcion": "Zona de precaución",
+                "explicacion": "Exige alto total obligatorio siempre."
+            }
+        },
+        "respuesta_correcta": "detenerse-completamente-y-continuar-cuando-sea-seguro"
     },
     {
+        "id": "me-20",
         "pregunta": "¿Qué debe hacer un conductor si un tren se aproxima?",
-        "opciones": [
-            "Acelerar para cruzar antes del tren",
-            "Detenerse a una distancia segura del cruce",
-            "Tocar la bocina y cruzar",
-            "Seguir sin detenerse"
-        ],
-        "respuesta_correcta": "Detenerse a una distancia segura del cruce"
+        "opciones": {
+            "acelerar-para-cruzar-antes-del-tren": {
+                "opcion": "Acelerar para cruzar antes del tren",
+                "explicacion": "Intentar ganarle el paso a un tren es mortal e ilegal."
+            },
+            "detenerse-a-una-distancia-segura-del-cruce": {
+                "opcion": "Detenerse a una distancia segura del cruce",
+                "explicacion": "Detente entre 15 y 50 pies del riel más cercano hasta que pase el tren, se apaguen las luces y suban las barreras."
+            },
+            "tocar-la-bocina-y-cruzar": {
+                "opcion": "Tocar la bocina y cruzar",
+                "explicacion": "La bocina no detiene a un tren."
+            },
+            "seguir-sin-detenerse": {
+                "opcion": "Seguir sin detenerse",
+                "explicacion": "Los trenes siempre tienen prioridad absoluta."
+            }
+        },
+        "respuesta_correcta": "detenerse-a-una-distancia-segura-del-cruce"
     },
     {
+        "id": "me-21",
         "pregunta": "Si ves una señal de ‘No entrar’, ¿qué significa?",
-        "opciones": [
-            "Entrada permitida para bicicletas",
-            "Prohibido entrar",
-            "Entrada solo para vehículos grandes",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Prohibido entrar"
+        "opciones": {
+            "entrada-permitida-para-bicicletas": {
+                "opcion": "Entrada permitida para bicicletas",
+                "explicacion": "La señal prohíbe el acceso a todo vehículo."
+            },
+            "prohibido-entrar": {
+                "opcion": "Prohibido entrar",
+                "explicacion": "La señal 'No entrar' ('DO NOT ENTER') indica que el tráfico circula en sentido contrario hacia ti."
+            },
+            "entrada-solo-para-vehiculos-grandes": {
+                "opcion": "Entrada solo para vehículos grandes",
+                "explicacion": "Ningún vehículo puede ingresar."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso dice 'YIELD'."
+            }
+        },
+        "respuesta_correcta": "prohibido-entrar"
     },
     {
+        "id": "me-22",
         "pregunta": "¿Qué significa una señal en forma de diamante amarilla?",
-        "opciones": [
-            "Advertencia de condiciones de la carretera",
-            "Ceda el paso",
-            "Pare completamente",
-            "Prohibido estacionar"
-        ],
-        "respuesta_correcta": "Advertencia de condiciones de la carretera"
+        "opciones": {
+            "advertencia-de-condiciones-de-la-carretera": {
+                "opcion": "Advertencia de condiciones de la carretera",
+                "explicacion": "Las señales amarillas en forma de diamante advierten peligros o condiciones especiales en la vía más adelante."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            },
+            "pare-completamente": {
+                "opcion": "Pare completamente",
+                "explicacion": "La señal de alto es octagonal roja."
+            },
+            "prohibido-estacionar": {
+                "opcion": "Prohibido estacionar",
+                "explicacion": "Las prohibiciones de estacionar usan letreros rectangulares blancos."
+            }
+        },
+        "respuesta_correcta": "advertencia-de-condiciones-de-la-carretera"
     },
     {
+        "id": "me-23",
         "pregunta": "Cuando manejes de noche, ¿cuándo debes usar luces altas?",
-        "opciones": [
-            "En ciudad con tráfico",
-            "Carreteras rurales sin tráfico",
-            "Siempre que quieras",
-            "Cuando llueve"
-        ],
-        "respuesta_correcta": "Carreteras rurales sin tráfico"
+        "opciones": {
+            "en-ciudad-con-trafico": {
+                "opcion": "En ciudad con tráfico",
+                "explicacion": "En ciudad o cerca de otros vehículos debes usar luces bajas."
+            },
+            "carreteras-rurales-sin-trafico": {
+                "opcion": "Carreteras rurales sin tráfico",
+                "explicacion": "Usa luces altas en carreteras oscuras fuera de zonas iluminadas cuando no haya vehículos acercándose de frente (a menos de 500 pies) ni delante de ti (a menos de 300 pies)."
+            },
+            "siempre-que-quieras": {
+                "opcion": "Siempre que quieras",
+                "explicacion": "Es ilegal deslumbrar a otros conductores con luces altas."
+            },
+            "cuando-llueve": {
+                "opcion": "Cuando llueve",
+                "explicacion": "Con lluvia o niebla debes usar luces bajas."
+            }
+        },
+        "respuesta_correcta": "carreteras-rurales-sin-trafico"
     },
     {
+        "id": "me-24",
         "pregunta": "Al adelantar a otro vehículo, ¿qué debes hacer antes de regresar al carril?",
-        "opciones": [
-            "Acelerar inmediatamente",
-            "Verificar espejos y punto ciego",
-            "Tocar bocina",
-            "Disminuir velocidad"
-        ],
-        "respuesta_correcta": "Verificar espejos y punto ciego"
+        "opciones": {
+            "acelerar-inmediatamente": {
+                "opcion": "Acelerar inmediatamente",
+                "explicacion": "Antes de volver a tu carril debes verificar que haya espacio suficiente."
+            },
+            "verificar-espejos-y-punto-ciego": {
+                "opcion": "Verificar espejos y punto ciego",
+                "explicacion": "Regresa a tu carril derecho solo cuando veas ambos faros del vehículo adelantado en tu espejo retrovisor interior, activa la direccional y revisa el punto ciego."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "Debes señalizar y comprobar espejos y punto ciego."
+            },
+            "disminuir-velocidad": {
+                "opcion": "Disminuir velocidad",
+                "explicacion": "Mantén una velocidad constante y segura al incorporarte."
+            }
+        },
+        "respuesta_correcta": "verificar-espejos-y-punto-ciego"
     },
     {
+        "id": "me-25",
         "pregunta": "Si tu vehículo comienza a patinar, ¿qué debes hacer?",
-        "opciones": [
-            "Girar en la dirección opuesta al patinaje",
-            "Girar en la dirección del patinaje y frenar suavemente",
-            "Acelerar para recuperar control",
-            "Frenar bruscamente"
-        ],
-        "respuesta_correcta": "Girar en la dirección del patinaje y frenar suavemente"
+        "opciones": {
+            "girar-en-la-direccion-opuesta-al-patinaje": {
+                "opcion": "Girar en la dirección opuesta al patinaje",
+                "explicacion": "Girar en sentido contrario hace que el vehículo dé un trompo."
+            },
+            "girar-en-la-direccion-del-patinaje-y-frenar-suavemente": {
+                "opcion": "Girar en la dirección del patinaje y frenar suavemente",
+                "explicacion": "Suelta el acelerador sin frenar bruscamente y dirige el volante suavemente hacia el mismo lado al que desliza la parte trasera del vehículo hasta recuperar tracción."
+            },
+            "acelerar-para-recuperar-control": {
+                "opcion": "Acelerar para recuperar control",
+                "explicacion": "Acelerar hace patinar más los neumáticos."
+            },
+            "frenar-bruscamente": {
+                "opcion": "Frenar bruscamente",
+                "explicacion": "Frenar de golpe bloquea las ruedas y agrava el derrape."
+            }
+        },
+        "respuesta_correcta": "girar-en-la-direccion-del-patinaje-y-frenar-suavemente"
     },
     {
+        "id": "me-26",
         "pregunta": "¿Cuál es la acción correcta al aproximarse a un semáforo amarillo?",
-        "opciones": [
-            "Acelerar para pasar",
-            "Detenerse si es seguro",
-            "Ignorar la luz",
-            "Tocar bocina"
-        ],
-        "respuesta_correcta": "Detenerse si es seguro"
+        "opciones": {
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar ante una luz amarilla aumenta el riesgo de pasarse la luz roja."
+            },
+            "detenerse-si-es-seguro": {
+                "opcion": "Detenerse si es seguro",
+                "explicacion": "La luz amarilla fija advierte que aparecerá la luz roja; detente antes de la línea de pare si puedes hacerlo sin frenar peligrosamente."
+            },
+            "ignorar-la-luz": {
+                "opcion": "Ignorar la luz",
+                "explicacion": "Ignorar el cambio de luz puede causar una colisión."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "La bocina no autoriza cruzar ante el cambio de luz."
+            }
+        },
+        "respuesta_correcta": "detenerse-si-es-seguro"
     },
     {
+        "id": "me-27",
         "pregunta": "Cuando te acerques a un ciclista, ¿qué debes hacer?",
-        "opciones": [
-            "Mantener distancia segura",
-            "Tocar la bocina para que se mueva",
-            "Acelerar para pasar",
-            "Ignorarlo"
-        ],
-        "respuesta_correcta": "Mantener distancia segura"
+        "opciones": {
+            "mantener-distancia-segura": {
+                "opcion": "Mantener distancia segura",
+                "explicacion": "En Maine debes dejar al menos 3 pies de separación lateral al adelantar a un ciclista y mantener distancia segura detrás de él."
+            },
+            "tocar-la-bocina-para-que-se-mueva": {
+                "opcion": "Tocar la bocina para que se mueva",
+                "explicacion": "Tocar la bocina cerca de un ciclista puede asustarlo y provocar una caída."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Debes moderar la velocidad y dejar al menos 3 pies de margen lateral."
+            },
+            "ignorarlo": {
+                "opcion": "Ignorarlo",
+                "explicacion": "Los ciclistas tienen derecho legal a circular por la vía."
+            }
+        },
+        "respuesta_correcta": "mantener-distancia-segura"
     },
     {
+        "id": "me-28",
         "pregunta": "¿Qué indica una señal de cruce escolar?",
-        "opciones": [
-            "Zona escolar, reducir velocidad y tener precaución",
-            "Prohibido estacionar",
-            "Ceda el paso",
-            "Curva peligrosa"
-        ],
-        "respuesta_correcta": "Zona escolar, reducir velocidad y tener precaución"
+        "opciones": {
+            "zona-escolar-reducir-velocidad-y-tener-precaucion": {
+                "opcion": "Zona escolar, reducir velocidad y tener precaución",
+                "explicacion": "Las señales pentagonales amarillas de cruce o zona escolar indican que debes bajar la velocidad (15 mph en zonas escolares de Maine cuando las luces parpadean o hay niños presentes) y vigilar atentamente."
+            },
+            "prohibido-estacionar": {
+                "opcion": "Prohibido estacionar",
+                "explicacion": "Las prohibiciones de estacionar usan letreros rectangulares blancos."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            },
+            "curva-peligrosa": {
+                "opcion": "Curva peligrosa",
+                "explicacion": "Las curvas se indican con diamantes amarillos."
+            }
+        },
+        "respuesta_correcta": "zona-escolar-reducir-velocidad-y-tener-precaucion"
     },
     {
+        "id": "me-29",
         "pregunta": "¿Qué significa una señal verde rectangular?",
-        "opciones": [
-            "Información o guía",
-            "Advertencia de peligro",
-            "Prohibido entrar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Información o guía"
+        "opciones": {
+            "informacion-o-guia": {
+                "opcion": "Información o guía",
+                "explicacion": "Las señales rectangulares verdes con letras blancas indican destinos, salidas, direcciones y distancias."
+            },
+            "advertencia-de-peligro": {
+                "opcion": "Advertencia de peligro",
+                "explicacion": "Las advertencias son amarillas o naranjas."
+            },
+            "prohibido-entrar": {
+                "opcion": "Prohibido entrar",
+                "explicacion": "Las prohibiciones usan rojo y blanco."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "informacion-o-guia"
     },
     {
+        "id": "me-30",
         "pregunta": "Si un vehículo de emergencia se aproxima con sirenas, ¿qué debes hacer?",
-        "opciones": [
-            "Continuar normalmente",
-            "Detenerse o apartarse al borde derecho",
-            "Acelerar para seguirlo",
-            "Tocar bocina"
-        ],
-        "respuesta_correcta": "Detenerse o apartarse al borde derecho"
+        "opciones": {
+            "continuar-normalmente": {
+                "opcion": "Continuar normalmente",
+                "explicacion": "Es obligatorio ceder el paso de inmediato."
+            },
+            "detenerse-o-apartarse-al-borde-derecho": {
+                "opcion": "Detenerse o apartarse al borde derecho",
+                "explicacion": "Señaliza, oríllate lo más posible hacia el borde derecho de la carretera y detente por completo hasta que pase el vehículo de emergencia."
+            },
+            "acelerar-para-seguirlo": {
+                "opcion": "Acelerar para seguirlo",
+                "explicacion": "En Maine está prohibido seguir a menos de 500 pies detrás de un vehículo de emergencia en servicio."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "Debes apartarte a la derecha y detenerte."
+            }
+        },
+        "respuesta_correcta": "detenerse-o-apartarse-al-borde-derecho"
     },
     {
+        "id": "me-31",
         "pregunta": "¿Qué significa una línea doble amarilla en el centro de la carretera?",
-        "opciones": [
-            "Prohibido adelantar en ambos sentidos",
-            "Adelantar permitido",
-            "Carril exclusivo para bicicletas",
-            "Zona escolar"
-        ],
-        "respuesta_correcta": "Prohibido adelantar en ambos sentidos"
+        "opciones": {
+            "prohibido-adelantar-en-ambos-sentidos": {
+                "opcion": "Prohibido adelantar en ambos sentidos",
+                "explicacion": "Una doble línea amarilla continua prohíbe cruzarla para adelantar desde cualquiera de los dos sentidos de circulación."
+            },
+            "adelantar-permitido": {
+                "opcion": "Adelantar permitido",
+                "explicacion": "El adelantamiento permitido se señala con línea amarilla discontinua."
+            },
+            "carril-exclusivo-para-bicicletas": {
+                "opcion": "Carril exclusivo para bicicletas",
+                "explicacion": "Los carriles de bicicletas llevan marcas blancas y símbolo de bicicleta."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las zonas escolares se indican con señales pentagonales."
+            }
+        },
+        "respuesta_correcta": "prohibido-adelantar-en-ambos-sentidos"
     },
     {
+        "id": "me-32",
         "pregunta": "Cuando manejes en niebla, ¿qué luces debes usar?",
-        "opciones": [
-            "Luces altas",
-            "Luces bajas",
-            "Solo luces de estacionamiento",
-            "Luces intermitentes"
-        ],
-        "respuesta_correcta": "Luces bajas"
+        "opciones": {
+            "luces-altas": {
+                "opcion": "Luces altas",
+                "explicacion": "Las luces altas se reflejan en las gotas de niebla y reducen la visibilidad."
+            },
+            "luces-bajas": {
+                "opcion": "Luces bajas",
+                "explicacion": "En niebla densa enciende las luces bajas y reduce la velocidad para detenerte dentro de tu campo visual."
+            },
+            "solo-luces-de-estacionamiento": {
+                "opcion": "Solo luces de estacionamiento",
+                "explicacion": "Conducir con luces de estacionamiento es ilegal y peligroso."
+            },
+            "luces-intermitentes": {
+                "opcion": "Luces intermitentes",
+                "explicacion": "Las luces intermitentes son para vehículos detenidos o en emergencia."
+            }
+        },
+        "respuesta_correcta": "luces-bajas"
     },
     {
+        "id": "me-33",
         "pregunta": "¿Qué indica un señalamiento de ‘Ceda el paso al peatón’?",
-        "opciones": [
-            "Detenerse solo si hay tráfico",
-            "Siempre ceder el paso a los peatones",
-            "Ignorar la señal",
-            "Continuar acelerando"
-        ],
-        "respuesta_correcta": "Siempre ceder el paso a los peatones"
+        "opciones": {
+            "detenerse-solo-si-hay-trafico": {
+                "opcion": "Detenerse solo si hay tráfico",
+                "explicacion": "Debes ceder el paso a los peatones siempre que crucen."
+            },
+            "siempre-ceder-el-paso-a-los-peatones": {
+                "opcion": "Siempre ceder el paso a los peatones",
+                "explicacion": "La ley de Maine exige detenerte y ceder el paso a los peatones en los cruces peatonales."
+            },
+            "ignorar-la-senal": {
+                "opcion": "Ignorar la señal",
+                "explicacion": "Violar el derecho de paso peatonal conlleva multas y puntos."
+            },
+            "continuar-acelerando": {
+                "opcion": "Continuar acelerando",
+                "explicacion": "Debes reducir velocidad y detenerte para ceder el paso."
+            }
+        },
+        "respuesta_correcta": "siempre-ceder-el-paso-a-los-peatones"
     },
     {
+        "id": "me-34",
         "pregunta": "Al conducir detrás de un camión grande, ¿qué precaución especial debes tener?",
-        "opciones": [
-            "Mantener distancia para no quedar en punto ciego",
-            "Adelantar muy cerca",
-            "Acelerar para mantenerse al lado",
-            "No hay precaución especial"
-        ],
-        "respuesta_correcta": "Mantener distancia para no quedar en punto ciego"
+        "opciones": {
+            "mantener-distancia-para-no-quedar-en-punto-ciego": {
+                "opcion": "Mantener distancia para no quedar en punto ciego",
+                "explicacion": "Los camiones grandes tienen amplios puntos ciegos detrás y a los costados; deja al menos 4 segundos de distancia y asegúrate de ver sus espejos."
+            },
+            "adelantar-muy-cerca": {
+                "opcion": "Adelantar muy cerca",
+                "explicacion": "Pegarte a un camión elimina tu visibilidad hacia adelante."
+            },
+            "acelerar-para-mantenerse-al-lado": {
+                "opcion": "Acelerar para mantenerse al lado",
+                "explicacion": "Nunca permanezcas junto a un camión en su punto ciego lateral."
+            },
+            "no-hay-precaucion-especial": {
+                "opcion": "No hay precaución especial",
+                "explicacion": "Los vehículos pesados necesitan mucha más distancia para frenar y girar."
+            }
+        },
+        "respuesta_correcta": "mantener-distancia-para-no-quedar-en-punto-ciego"
     },
     {
+        "id": "me-35",
         "pregunta": "Si quieres girar a la derecha en un semáforo rojo, ¿qué debes hacer primero?",
-        "opciones": [
-            "Detenerse completamente y ceder el paso a peatones y tráfico",
-            "Girar sin detenerse",
-            "Solo mirar el tráfico y girar",
-            "Acelerar para cruzar"
-        ],
-        "respuesta_correcta": "Detenerse completamente y ceder el paso a peatones y tráfico"
+        "opciones": {
+            "detenerse-completamente-y-ceder-el-paso-a-peatones-y-trafico": {
+                "opcion": "Detenerse completamente y ceder el paso a peatones y tráfico",
+                "explicacion": "En Maine está permitido girar a la derecha con luz roja tras detenerte por completo antes de la línea de pare, comprobar que no haya señal de 'No Turn on Red' y ceder el paso a peatones y vehículos."
+            },
+            "girar-sin-detenerse": {
+                "opcion": "Girar sin detenerse",
+                "explicacion": "Girar en rojo sin hacer alto total es una infracción grave."
+            },
+            "solo-mirar-el-trafico-y-girar": {
+                "opcion": "Solo mirar el tráfico y girar",
+                "explicacion": "Debes detener las ruedas por completo antes de girar."
+            },
+            "acelerar-para-cruzar": {
+                "opcion": "Acelerar para cruzar",
+                "explicacion": "Debes detenerte por completo y ceder el paso."
+            }
+        },
+        "respuesta_correcta": "detenerse-completamente-y-ceder-el-paso-a-peatones-y-trafico"
     },
     {
+        "id": "me-36",
         "pregunta": "Cuando hay hielo en la carretera, ¿cómo debes frenar?",
-        "opciones": [
-            "Frenar bruscamente",
-            "Frenar suavemente y con anticipación",
-            "No frenar nunca",
-            "Acelerar y girar"
-        ],
-        "respuesta_correcta": "Frenar suavemente y con anticipación"
+        "opciones": {
+            "frenar-bruscamente": {
+                "opcion": "Frenar bruscamente",
+                "explicacion": "Frenar de golpe sobre hielo bloquea las llantas y provoca un derrape."
+            },
+            "frenar-suavemente-y-con-anticipacion": {
+                "opcion": "Frenar suavemente y con anticipación",
+                "explicacion": "Sobre hielo la distancia de frenado aumenta hasta diez veces; reduce velocidad con tiempo y aplica los frenos con suavidad."
+            },
+            "no-frenar-nunca": {
+                "opcion": "No frenar nunca",
+                "explicacion": "Debes frenar con suavidad y anticipación."
+            },
+            "acelerar-y-girar": {
+                "opcion": "Acelerar y girar",
+                "explicacion": "Evita aceleraciones y giros bruscos sobre hielo."
+            }
+        },
+        "respuesta_correcta": "frenar-suavemente-y-con-anticipacion"
     },
     {
+        "id": "me-37",
         "pregunta": "Si estás estacionado en paralelo, ¿qué distancia máxima debes dejar del borde de la acera?",
-        "opciones": ["12 pulgadas", "18 pulgadas", "24 pulgadas", "6 pulgadas"],
-        "respuesta_correcta": "12 pulgadas"
+        "opciones": {
+            "12-pulgadas": {
+                "opcion": "12 pulgadas",
+                "explicacion": "En Maine, al estacionar en paralelo junto a una acera, las ruedas del lado de la acera deben quedar a no más de 12 pulgadas (1 pie) del bordillo."
+            },
+            "18-pulgadas": {
+                "opcion": "18 pulgadas",
+                "explicacion": "Dieciocho pulgadas excede el límite legal de 12 pulgadas en Maine."
+            },
+            "24-pulgadas": {
+                "opcion": "24 pulgadas",
+                "explicacion": "Dejar el vehículo a 2 pies del bordillo obstruye el carril de circulación."
+            },
+            "6-pulgadas": {
+                "opcion": "6 pulgadas",
+                "explicacion": "El máximo legal permitido en Maine es de 12 pulgadas."
+            }
+        },
+        "respuesta_correcta": "12-pulgadas"
     },
     {
+        "id": "me-38",
         "pregunta": "¿Qué significa una señal de tránsito circular amarilla con borde negro?",
-        "opciones": [
-            "Advertencia de cruce ferroviario",
-            "Zona escolar",
-            "Prohibido girar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Advertencia de cruce ferroviario"
+        "opciones": {
+            "advertencia-de-cruce-ferroviario": {
+                "opcion": "Advertencia de cruce ferroviario",
+                "explicacion": "La señal circular amarilla con una 'X' negra y las letras 'RR' es la advertencia anticipada estándar de cruce ferroviario."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales."
+            },
+            "prohibido-girar": {
+                "opcion": "Prohibido girar",
+                "explicacion": "Las prohibiciones de giro llevan círculos rojos tachados."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "advertencia-de-cruce-ferroviario"
     },
     {
+        "id": "me-39",
         "pregunta": "¿Cuál es la regla al acercarse a un semáforo con flechas verdes?",
-        "opciones": [
-            "Puedes girar en la dirección de la flecha",
-            "Debes detenerte",
-            "Ignorar la flecha",
-            "Acelerar"
-        ],
-        "respuesta_correcta": "Puedes girar en la dirección de la flecha"
+        "opciones": {
+            "puedes-girar-en-la-direccion-de-la-flecha": {
+                "opcion": "Puedes girar en la dirección de la flecha",
+                "explicacion": "Una flecha verde otorga giro protegido en la dirección indicada, tras comprobar que el cruce esté libre de peatones y vehículos rezagados."
+            },
+            "debes-detenerte": {
+                "opcion": "Debes detenerte",
+                "explicacion": "La flecha verde autoriza avanzar en la dirección señalada."
+            },
+            "ignorar-la-flecha": {
+                "opcion": "Ignorar la flecha",
+                "explicacion": "La flecha verde regula el giro permitido para tu carril."
+            },
+            "acelerar": {
+                "opcion": "Acelerar",
+                "explicacion": "Avanza con precaución cediendo el paso a peatones o vehículos que aún despejen el cruce."
+            }
+        },
+        "respuesta_correcta": "puedes-girar-en-la-direccion-de-la-flecha"
     },
     {
+        "id": "me-40",
         "pregunta": "Si un vehículo viene en sentido contrario y tu carril es estrecho, ¿qué debes hacer?",
-        "opciones": [
-            "Ceder el paso y moverse a la derecha",
-            "Mantener tu carril",
-            "Acelerar para pasar primero",
-            "Tocar bocina"
-        ],
-        "respuesta_correcta": "Ceder el paso y moverse a la derecha"
+        "opciones": {
+            "ceder-el-paso-y-moverse-a-la-derecha": {
+                "opcion": "Ceder el paso y moverse a la derecha",
+                "explicacion": "En vías estrechas o de montaña sin espacio para dos vehículos, reduce velocidad, muévete lo más posible a la derecha y cede el paso si tu carril está obstruido (o si bajas pendiente en vías de montaña)."
+            },
+            "mantener-tu-carril": {
+                "opcion": "Mantener tu carril",
+                "explicacion": "Si el paso es estrecho ambos deben moderar velocidad y apartarse a la derecha."
+            },
+            "acelerar-para-pasar-primero": {
+                "opcion": "Acelerar para pasar primero",
+                "explicacion": "Acelerar en un paso estrecho provoca choques frontales."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "Debes bajar la velocidad y apartarte a la derecha."
+            }
+        },
+        "respuesta_correcta": "ceder-el-paso-y-moverse-a-la-derecha"
     },
     {
+        "id": "me-41",
         "pregunta": "Cuando un semáforo está apagado, ¿cómo debes proceder en una intersección?",
-        "opciones": [
-            "Como si hubiera señal de alto",
-            "Como si fuera un ceda el paso",
-            "Ignorar la intersección",
-            "Acelerar para pasar"
-        ],
-        "respuesta_correcta": "Como si fuera un ceda el paso"
+        "opciones": {
+            "como-si-hubiera-senal-de-alto": {
+                "opcion": "Como si hubiera señal de alto",
+                "explicacion": "En el código de tránsito de Maine, un semáforo apagado se trata como una intersección de alto en cuatro vías (detenerse todos), aunque la clave registrada en este reactivo es 'Como si fuera un ceda el paso'."
+            },
+            "como-si-fuera-un-ceda-el-paso": {
+                "opcion": "Como si fuera un ceda el paso",
+                "explicacion": "En este reactivo de Maine la clave registrada es 'Como si fuera un ceda el paso' (nota: la normativa estándar de Maine exige detenerse por completo como en una señal de alto de cuatro vías cuando un semáforo está apagado)."
+            },
+            "ignorar-la-interseccion": {
+                "opcion": "Ignorar la intersección",
+                "explicacion": "Nunca cruces sin reducir velocidad y verificar ambos lados."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar en una intersección sin semáforo activo es muy peligroso."
+            }
+        },
+        "respuesta_correcta": "como-si-fuera-un-ceda-el-paso"
     },
     {
+        "id": "me-42",
         "pregunta": "Si te acercas a una zona de construcción, ¿qué debes hacer?",
-        "opciones": [
-            "Reducir velocidad y obedecer señales",
-            "Mantener velocidad",
-            "Acelerar para pasar rápido",
-            "Tocar bocina para advertir"
-        ],
-        "respuesta_correcta": "Reducir velocidad y obedecer señales"
+        "opciones": {
+            "reducir-velocidad-y-obedecer-senales": {
+                "opcion": "Reducir velocidad y obedecer señales",
+                "explicacion": "En zonas de trabajo vial reduce la velocidad, mantente alerta a trabajadores y maquinaria y obedece las señales naranjas y al banderillero (las multas se duplican en zonas de obra en Maine)."
+            },
+            "mantener-velocidad": {
+                "opcion": "Mantener velocidad",
+                "explicacion": "Las zonas de construcción exigen reducir la velocidad."
+            },
+            "acelerar-para-pasar-rapido": {
+                "opcion": "Acelerar para pasar rápido",
+                "explicacion": "Exceder el límite en zonas de obras conlleva multas duplicadas."
+            },
+            "tocar-bocina-para-advertir": {
+                "opcion": "Tocar bocina para advertir",
+                "explicacion": "Reduce velocidad y sigue las indicaciones de las señales y trabajadores."
+            }
+        },
+        "respuesta_correcta": "reducir-velocidad-y-obedecer-senales"
     },
     {
+        "id": "me-43",
         "pregunta": "¿Qué indica una señal de no estacionar con una 'E' tachada?",
-        "opciones": [
-            "No estacionar",
-            "Solo estacionamiento permitido",
-            "Ceda el paso",
-            "Zona de carga"
-        ],
-        "respuesta_correcta": "No estacionar"
+        "opciones": {
+            "no-estacionar": {
+                "opcion": "No estacionar",
+                "explicacion": "Una letra 'P' (o 'E' en español) dentro de un círculo rojo tachado indica prohibición de estacionar en ese lugar."
+            },
+            "solo-estacionamiento-permitido": {
+                "opcion": "Solo estacionamiento permitido",
+                "explicacion": "La línea diagonal roja indica prohibición."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            },
+            "zona-de-carga": {
+                "opcion": "Zona de carga",
+                "explicacion": "Las zonas de carga usan letreros específicos de 'Loading Zone'."
+            }
+        },
+        "respuesta_correcta": "no-estacionar"
     },
     {
+        "id": "me-44",
         "pregunta": "¿Cuál es la edad mínima para obtener una licencia de conducir en Maine?",
-        "opciones": ["15 años", "16 años", "17 años", "18 años"],
-        "respuesta_correcta": "16 años"
+        "opciones": {
+            "15-anos": {
+                "opcion": "15 años",
+                "explicacion": "A los 15 años en Maine se puede solicitar el permiso de aprendizaje ('learner's permit')."
+            },
+            "16-anos": {
+                "opcion": "16 años",
+                "explicacion": "En Maine, la edad mínima para obtener una licencia de conducir provisional ('intermediate license') tras completar el curso de educación vial y las horas de práctica supervisada es de 16 años."
+            },
+            "17-anos": {
+                "opcion": "17 años",
+                "explicacion": "A los 16 años ya se puede obtener la licencia intermedia en Maine."
+            },
+            "18-anos": {
+                "opcion": "18 años",
+                "explicacion": "A los 18 años se obtiene la licencia sin restricciones de operador joven."
+            }
+        },
+        "respuesta_correcta": "16-anos"
     },
     {
+        "id": "me-45",
         "pregunta": "Si un semáforo tiene luz verde y un peatón está cruzando, ¿qué debes hacer?",
-        "opciones": [
-            "Continuar, el peatón debe esperar",
-            "Detenerse y ceder el paso al peatón",
-            "Acelerar para pasar antes que el peatón",
-            "Tocar bocina"
-        ],
-        "respuesta_correcta": "Detenerse y ceder el paso al peatón"
+        "opciones": {
+            "continuar-el-peaton-debe-esperar": {
+                "opcion": "Continuar, el peatón debe esperar",
+                "explicacion": "Los peatones que cruzan dentro del paso peatonal tienen prioridad sobre los vehículos con luz verde."
+            },
+            "detenerse-y-ceder-el-paso-al-peaton": {
+                "opcion": "Detenerse y ceder el paso al peatón",
+                "explicacion": "Incluso con luz verde debes detenerte y ceder el paso a los peatones que están cruzando la intersección."
+            },
+            "acelerar-para-pasar-antes-que-el-peaton": {
+                "opcion": "Acelerar para pasar antes que el peatón",
+                "explicacion": "Acelerar frente a un peatón cruzando es ilegal y mortal."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "Debes detenerte y esperar a que termine de cruzar."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-ceder-el-paso-al-peaton"
     },
     {
+        "id": "me-46",
         "pregunta": "¿Qué indica una señal de límite de velocidad con una flecha hacia abajo?",
-        "opciones": [
-            "Comienza la zona de velocidad indicada",
-            "Fin de la zona de velocidad indicada",
-            "Zona escolar",
-            "Precaución de curva"
-        ],
-        "respuesta_correcta": "Comienza la zona de velocidad indicada"
+        "opciones": {
+            "comienza-la-zona-de-velocidad-indicada": {
+                "opcion": "Comienza la zona de velocidad indicada",
+                "explicacion": "Una señal de límite de velocidad acompañada de una flecha hacia abajo o 'BEGINS' indica el punto exacto donde entra en vigor ese límite."
+            },
+            "fin-de-la-zona-de-velocidad-indicada": {
+                "opcion": "Fin de la zona de velocidad indicada",
+                "explicacion": "El fin de una zona de velocidad dice 'END' o muestra el nuevo límite."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales amarillas."
+            },
+            "precaucion-de-curva": {
+                "opcion": "Precaución de curva",
+                "explicacion": "Las curvas se indican con diamantes amarillos."
+            }
+        },
+        "respuesta_correcta": "comienza-la-zona-de-velocidad-indicada"
     },
     {
+        "id": "me-47",
         "pregunta": "Si te encuentras con una señal de ‘Stop Ahead’, ¿qué debes hacer?",
-        "opciones": [
-            "Disminuir velocidad y prepararte para detenerte",
-            "Ignorar la señal",
-            "Acelerar antes de llegar",
-            "Solo mirar a la derecha"
-        ],
-        "respuesta_correcta": "Disminuir velocidad y prepararte para detenerte"
+        "opciones": {
+            "disminuir-velocidad-y-prepararte-para-detenerte": {
+                "opcion": "Disminuir velocidad y prepararte para detenerte",
+                "explicacion": "La señal 'Stop Ahead' advierte con anticipación que más adelante hay una señal de alto ('STOP'); comienza a frenar con tiempo."
+            },
+            "ignorar-la-senal": {
+                "opcion": "Ignorar la señal",
+                "explicacion": "Prepara el frenado para detenerte por completo en la próxima intersección."
+            },
+            "acelerar-antes-de-llegar": {
+                "opcion": "Acelerar antes de llegar",
+                "explicacion": "Acelerar dificultará detenerte a tiempo."
+            },
+            "solo-mirar-a-la-derecha": {
+                "opcion": "Solo mirar a la derecha",
+                "explicacion": "Debes reducir velocidad y detenerte por completo en el alto."
+            }
+        },
+        "respuesta_correcta": "disminuir-velocidad-y-prepararte-para-detenerte"
     },
     {
+        "id": "me-48",
         "pregunta": "Cuando estás manejando detrás de un vehículo que hace una maniobra de giro a la izquierda, ¿qué debes hacer?",
-        "opciones": [
-            "Adelantar por la derecha",
-            "Disminuir velocidad y esperar",
-            "Tocar bocina y adelantar",
-            "Girar también a la izquierda"
-        ],
-        "respuesta_correcta": "Disminuir velocidad y esperar"
+        "opciones": {
+            "adelantar-por-la-derecha": {
+                "opcion": "Adelantar por la derecha",
+                "explicacion": "En carreteras de un solo carril por sentido está prohibido salir al arcén para rebasar por la derecha."
+            },
+            "disminuir-velocidad-y-esperar": {
+                "opcion": "Disminuir velocidad y esperar",
+                "explicacion": "Reduce la velocidad y espera detrás a una distancia segura hasta que el vehículo delantero complete su giro a la izquierda."
+            },
+            "tocar-bocina-y-adelantar": {
+                "opcion": "Tocar bocina y adelantar",
+                "explicacion": "Espera con paciencia detrás del vehículo que gira."
+            },
+            "girar-tambien-a-la-izquierda": {
+                "opcion": "Girar también a la izquierda",
+                "explicacion": "Continúa tu ruta una vez que el vehículo haya despejado el carril."
+            }
+        },
+        "respuesta_correcta": "disminuir-velocidad-y-esperar"
     },
     {
+        "id": "me-49",
         "pregunta": "Si hay hielo negro en la carretera, ¿cómo debes conducir?",
-        "opciones": [
-            "Aumentar velocidad y frenar fuerte",
-            "Reducir velocidad y conducir con precaución",
-            "Mantener velocidad normal",
-            "Evitar el freno a toda costa"
-        ],
-        "respuesta_correcta": "Reducir velocidad y conducir con precaución"
+        "opciones": {
+            "aumentar-velocidad-y-frenar-fuerte": {
+                "opcion": "Aumentar velocidad y frenar fuerte",
+                "explicacion": "Sobre hielo negro acelerar o frenar bruscamente hace perder el control de inmediato."
+            },
+            "reducir-velocidad-y-conducir-con-precaucion": {
+                "opcion": "Reducir velocidad y conducir con precaución",
+                "explicacion": "El hielo negro es una capa transparente casi invisible sobre el asfalto; reduce velocidad, evita movimientos bruscos y aumenta la distancia de seguimiento."
+            },
+            "mantener-velocidad-normal": {
+                "opcion": "Mantener velocidad normal",
+                "explicacion": "El hielo negro reduce casi a cero la adherencia de las llantas."
+            },
+            "evitar-el-freno-a-toda-costa": {
+                "opcion": "Evitar el freno a toda costa",
+                "explicacion": "Puedes frenar con mucha suavidad y anticipación si es necesario."
+            }
+        },
+        "respuesta_correcta": "reducir-velocidad-y-conducir-con-precaucion"
     },
     {
+        "id": "me-50",
         "pregunta": "Cuando una línea amarilla discontinua está al lado de una continua, ¿qué significa?",
-        "opciones": [
-            "El lado con línea discontinua puede adelantar si es seguro",
-            "Ningún vehículo puede adelantar",
-            "Solo bicicletas pueden adelantar",
-            "Zona escolar"
-        ],
-        "respuesta_correcta": "El lado con línea discontinua puede adelantar si es seguro"
+        "opciones": {
+            "el-lado-con-linea-discontinua-puede-adelantar-si-es-seguro": {
+                "opcion": "El lado con línea discontinua puede adelantar si es seguro",
+                "explicacion": "Cuando hay una línea amarilla discontinua junto a una continua, únicamente los vehículos situados del lado de la línea discontinua pueden cruzarla para adelantar con visibilidad clara."
+            },
+            "ningun-vehiculo-puede-adelantar": {
+                "opcion": "Ningún vehículo puede adelantar",
+                "explicacion": "El lado con línea discontinua sí tiene permitido adelantar."
+            },
+            "solo-bicicletas-pueden-adelantar": {
+                "opcion": "Solo bicicletas pueden adelantar",
+                "explicacion": "Aplica a todos los vehículos que circulan del lado discontinuo."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las zonas escolares se indican con señales pentagonales."
+            }
+        },
+        "respuesta_correcta": "el-lado-con-linea-discontinua-puede-adelantar-si-es-seguro"
     },
     {
+        "id": "me-51",
         "pregunta": "Si un vehículo entra repentinamente a tu carril, ¿qué debes hacer primero?",
-        "opciones": [
-            "Frenar o moverte para evitar colisión",
-            "Acelerar para pasar",
-            "Tocar bocina y seguir",
-            "Ignorar el vehículo"
-        ],
-        "respuesta_correcta": "Frenar o moverte para evitar colisión"
+        "opciones": {
+            "frenar-o-moverte-para-evitar-colision": {
+                "opcion": "Frenar o moverte para evitar colisión",
+                "explicacion": "Levanta el pie del acelerador, frena de forma controlada o cámbiate a un carril despejado para evitar el choque."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar cierra el espacio y provoca una colisión."
+            },
+            "tocar-bocina-y-seguir": {
+                "opcion": "Tocar bocina y seguir",
+                "explicacion": "La prioridad es evitar el impacto frenando o apartándote con seguridad."
+            },
+            "ignorar-el-vehiculo": {
+                "opcion": "Ignorar el vehículo",
+                "explicacion": "Debes reaccionar de inmediato para mantener el margen de seguridad."
+            }
+        },
+        "respuesta_correcta": "frenar-o-moverte-para-evitar-colision"
     },
     {
+        "id": "me-52",
         "pregunta": "¿Qué significa una señal amarilla con forma de pentágono?",
-        "opciones": [
-            "Zona escolar",
-            "Cruce de ferrocarril",
-            "Ceda el paso",
-            "Zona residencial"
-        ],
-        "respuesta_correcta": "Zona escolar"
+        "opciones": {
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales pentagonales amarillas (cinco lados) indican exclusivamente zonas escolares o cruces escolares."
+            },
+            "cruce-de-ferrocarril": {
+                "opcion": "Cruce de ferrocarril",
+                "explicacion": "Los cruces ferroviarios usan señales circulares con 'X' y 'RR'."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            },
+            "zona-residencial": {
+                "opcion": "Zona residencial",
+                "explicacion": "Las zonas residenciales usan letreros rectangulares blancos de límite de velocidad."
+            }
+        },
+        "respuesta_correcta": "zona-escolar"
     },
     {
+        "id": "me-53",
         "pregunta": "Al conducir en una carretera con lluvia intensa, ¿qué precaución debes tomar?",
-        "opciones": [
-            "Aumentar velocidad para no mojarte",
-            "Reducir velocidad y aumentar distancia de seguimiento",
-            "Encender luces altas",
-            "Solo mirar la línea central"
-        ],
-        "respuesta_correcta": "Reducir velocidad y aumentar distancia de seguimiento"
+        "opciones": {
+            "aumentar-velocidad-para-no-mojarte": {
+                "opcion": "Aumentar velocidad para no mojarte",
+                "explicacion": "Acelerar bajo lluvia intensa provoca hidroplaneo."
+            },
+            "reducir-velocidad-y-aumentar-distancia-de-seguimiento": {
+                "opcion": "Reducir velocidad y aumentar distancia de seguimiento",
+                "explicacion": "Con lluvia intensa baja la velocidad, enciende los faros delanteros y deja más espacio delante para frenar con seguridad."
+            },
+            "encender-luces-altas": {
+                "opcion": "Encender luces altas",
+                "explicacion": "Las luces altas se reflejan en la lluvia y reducen la visibilidad."
+            },
+            "solo-mirar-la-linea-central": {
+                "opcion": "Solo mirar la línea central",
+                "explicacion": "Debes mantener la vista lejos hacia adelante y vigilar todo tu entorno."
+            }
+        },
+        "respuesta_correcta": "reducir-velocidad-y-aumentar-distancia-de-seguimiento"
     },
     {
+        "id": "me-54",
         "pregunta": "¿Cuál es la distancia mínima para estacionar de un hidrante?",
-        "opciones": ["10 pies", "15 pies", "20 pies", "5 pies"],
-        "respuesta_correcta": "10 pies"
+        "opciones": {
+            "10-pies": {
+                "opcion": "10 pies",
+                "explicacion": "La ley de Maine prohíbe estacionar a menos de 10 pies de un hidrante contra incendios."
+            },
+            "15-pies": {
+                "opcion": "15 pies",
+                "explicacion": "En Maine la distancia mínima legal respecto a un hidrante es de 10 pies."
+            },
+            "20-pies": {
+                "opcion": "20 pies",
+                "explicacion": "20 pies es la distancia mínima respecto a un cruce peatonal o intersección en Maine."
+            },
+            "5-pies": {
+                "opcion": "5 pies",
+                "explicacion": "Cinco pies es demasiado cerca y obstruye el acceso de los bomberos."
+            }
+        },
+        "respuesta_correcta": "10-pies"
     },
     {
+        "id": "me-55",
         "pregunta": "¿Qué indica una señal de tráfico con un símbolo de flecha en curva?",
-        "opciones": [
-            "Curva peligrosa",
-            "Fin de curva",
-            "Cruce de ferrocarril",
-            "Zona escolar"
-        ],
-        "respuesta_correcta": "Curva peligrosa"
+        "opciones": {
+            "curva-peligrosa": {
+                "opcion": "Curva peligrosa",
+                "explicacion": "El diamante amarillo con una flecha curva advierte una curva pronunciada más adelante; baja la velocidad antes de entrar."
+            },
+            "fin-de-curva": {
+                "opcion": "Fin de curva",
+                "explicacion": "No existen señales de 'fin de curva'."
+            },
+            "cruce-de-ferrocarril": {
+                "opcion": "Cruce de ferrocarril",
+                "explicacion": "Los cruces ferroviarios usan señales circulares con 'X' y 'RR'."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las zonas escolares usan señales pentagonales."
+            }
+        },
+        "respuesta_correcta": "curva-peligrosa"
     },
     {
+        "id": "me-56",
         "pregunta": "Al girar a la izquierda en una calle de un solo sentido desde otra de un solo sentido, ¿por dónde debes girar?",
-        "opciones": [
-            "Por el carril más cercano al centro",
-            "Por el carril más cercano a la acera",
-            "Depende del tráfico",
-            "Por cualquier carril"
-        ],
-        "respuesta_correcta": "Por el carril más cercano al centro"
+        "opciones": {
+            "por-el-carril-mas-cercano-al-centro": {
+                "opcion": "Por el carril más cercano al centro",
+                "explicacion": "En este reactivo de Maine la clave registrada es 'Por el carril más cercano al centro' (nota: al girar a la izquierda desde una calle de un solo sentido hacia otra de un solo sentido, en la normativa general se gira desde el carril extremo izquierdo hacia el carril extremo izquierdo)."
+            },
+            "por-el-carril-mas-cercano-a-la-acera": {
+                "opcion": "Por el carril más cercano a la acera",
+                "explicacion": "Girar a la izquierda desde el carril derecho cruzaría todos los carriles de tráfico."
+            },
+            "depende-del-trafico": {
+                "opcion": "Depende del tráfico",
+                "explicacion": "Siempre debes ubicarte en el carril designado antes de llegar a la intersección."
+            },
+            "por-cualquier-carril": {
+                "opcion": "Por cualquier carril",
+                "explicacion": "Solo puedes girar desde el carril extremo izquierdo (o carriles con flecha de giro)."
+            }
+        },
+        "respuesta_correcta": "por-el-carril-mas-cercano-al-centro"
     },
     {
+        "id": "me-57",
         "pregunta": "Si te aproximas a una intersección con luz verde, pero un vehículo entra en tu camino, ¿qué debes hacer?",
-        "opciones": [
-            "Continuar, tienes luz verde",
-            "Frenar o desviarte para evitar colisión",
-            "Tocar bocina y acelerar",
-            "Girar a la derecha inmediatamente"
-        ],
-        "respuesta_correcta": "Frenar o desviarte para evitar colisión"
+        "opciones": {
+            "continuar-tienes-luz-verde": {
+                "opcion": "Continuar, tienes luz verde",
+                "explicacion": "Tener luz verde nunca autoriza chocar contra otro vehículo que invade tu trayectoria."
+            },
+            "frenar-o-desviarte-para-evitar-colision": {
+                "opcion": "Frenar o desviarte para evitar colisión",
+                "explicacion": "La conducción defensiva exige frenar o maniobrar con seguridad para evitar cualquier accidente, incluso cuando tienes prioridad."
+            },
+            "tocar-bocina-y-acelerar": {
+                "opcion": "Tocar bocina y acelerar",
+                "explicacion": "Acelerar provocará un impacto seguro."
+            },
+            "girar-a-la-derecha-inmediatamente": {
+                "opcion": "Girar a la derecha inmediatamente",
+                "explicacion": "Solo gira si el carril derecho está libre y es seguro."
+            }
+        },
+        "respuesta_correcta": "frenar-o-desviarte-para-evitar-colision"
     },
     {
+        "id": "me-58",
         "pregunta": "¿Qué significa una señal en forma de rombo naranja?",
-        "opciones": [
-            "Zona de construcción o mantenimiento",
-            "Zona escolar",
-            "Prohibido estacionar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Zona de construcción o mantenimiento"
+        "opciones": {
+            "zona-de-construccion-o-mantenimiento": {
+                "opcion": "Zona de construcción o mantenimiento",
+                "explicacion": "Las señales naranjas en forma de diamante advierten obras viales, mantenimiento o desvíos temporales; baja la velocidad y mantente alerta."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales amarillas."
+            },
+            "prohibido-estacionar": {
+                "opcion": "Prohibido estacionar",
+                "explicacion": "Las prohibiciones de estacionar usan letreros rectangulares blancos."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "zona-de-construccion-o-mantenimiento"
     },
     {
+        "id": "me-59",
         "pregunta": "¿Cuál es la acción correcta si un semáforo está en rojo pero un oficial de policía te indica continuar?",
-        "opciones": [
-            "Seguir la indicación del policía",
-            "Esperar hasta que cambie a verde",
-            "Ignorar al oficial",
-            "Girar a la derecha"
-        ],
-        "respuesta_correcta": "Seguir la indicación del policía"
+        "opciones": {
+            "seguir-la-indicacion-del-policia": {
+                "opcion": "Seguir la indicación del policía",
+                "explicacion": "Siempre debes obedecer las órdenes directas de un oficial de policía por encima de cualquier semáforo o señal fija."
+            },
+            "esperar-hasta-que-cambie-a-verde": {
+                "opcion": "Esperar hasta que cambie a verde",
+                "explicacion": "Las indicaciones del oficial anulan temporalmente la luz roja."
+            },
+            "ignorar-al-oficial": {
+                "opcion": "Ignorar al oficial",
+                "explicacion": "Desobedecer a un oficial de tránsito es ilegal."
+            },
+            "girar-a-la-derecha": {
+                "opcion": "Girar a la derecha",
+                "explicacion": "Avanza en la dirección que te indique el oficial."
+            }
+        },
+        "respuesta_correcta": "seguir-la-indicacion-del-policia"
     },
     {
+        "id": "me-60",
         "pregunta": "Si tu vehículo comienza a derrapar hacia la derecha, ¿qué debes hacer?",
-        "opciones": [
-            "Girar el volante hacia la derecha y frenar suavemente",
-            "Girar hacia la izquierda",
-            "Frenar bruscamente",
-            "Acelerar para recuperar control"
-        ],
-        "respuesta_correcta": "Girar el volante hacia la derecha y frenar suavemente"
+        "opciones": {
+            "girar-el-volante-hacia-la-derecha-y-frenar-suavemente": {
+                "opcion": "Girar el volante hacia la derecha y frenar suavemente",
+                "explicacion": "Suelta el acelerador sin frenar bruscamente y dirige el volante suavemente hacia el mismo lado al que derrapa la parte trasera (a la derecha) hasta recuperar agarre."
+            },
+            "girar-hacia-la-izquierda": {
+                "opcion": "Girar hacia la izquierda",
+                "explicacion": "Girar en sentido contrario hace que el vehículo dé un trompo."
+            },
+            "frenar-bruscamente": {
+                "opcion": "Frenar bruscamente",
+                "explicacion": "Frenar de golpe bloquea las llantas y agrava el derrape."
+            },
+            "acelerar-para-recuperar-control": {
+                "opcion": "Acelerar para recuperar control",
+                "explicacion": "Acelerar hace patinar más los neumáticos."
+            }
+        },
+        "respuesta_correcta": "girar-el-volante-hacia-la-derecha-y-frenar-suavemente"
     },
     {
+        "id": "me-61",
         "pregunta": "¿Qué indica una señal de tráfico blanca con letras negras?",
-        "opciones": [
-            "Regulación de tráfico",
-            "Advertencia de peligro",
-            "Zona escolar",
-            "Zona de construcción"
-        ],
-        "respuesta_correcta": "Regulación de tráfico"
+        "opciones": {
+            "regulacion-de-trafico": {
+                "opcion": "Regulación de tráfico",
+                "explicacion": "Las señales rectangulares blancas con letras negras son señales reglamentarias que indican leyes de tránsito obligatorias (límites de velocidad, prohibiciones, carriles obligatorios)."
+            },
+            "advertencia-de-peligro": {
+                "opcion": "Advertencia de peligro",
+                "explicacion": "Las advertencias son amarillas en forma de diamante."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales amarillas."
+            },
+            "zona-de-construccion": {
+                "opcion": "Zona de construcción",
+                "explicacion": "Las zonas de construcción usan señales naranjas."
+            }
+        },
+        "respuesta_correcta": "regulacion-de-trafico"
     },
     {
+        "id": "me-62",
         "pregunta": "Cuando un ciclista está girando a la izquierda, ¿qué debes hacer si estás detrás?",
-        "opciones": [
-            "Adelantar inmediatamente",
-            "Mantener distancia y esperar",
-            "Tocar bocina",
-            "Girar a la izquierda también"
-        ],
-        "respuesta_correcta": "Mantener distancia y esperar"
+        "opciones": {
+            "adelantar-inmediatamente": {
+                "opcion": "Adelantar inmediatamente",
+                "explicacion": "No adelantes a un ciclista que está señalizando o ejecutando un giro a la izquierda."
+            },
+            "mantener-distancia-y-esperar": {
+                "opcion": "Mantener distancia y esperar",
+                "explicacion": "Los ciclistas tienen los mismos derechos que los vehículos; baja la velocidad, mantén distancia y espera a que complete su giro."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "Tocar la bocina puede asustar al ciclista y hacerlo caer."
+            },
+            "girar-a-la-izquierda-tambien": {
+                "opcion": "Girar a la izquierda también",
+                "explicacion": "Espera detrás de él hasta que despeje el carril."
+            }
+        },
+        "respuesta_correcta": "mantener-distancia-y-esperar"
     },
     {
+        "id": "me-63",
         "pregunta": "¿Qué significa una luz amarilla fija en un semáforo?",
-        "opciones": [
-            "Proceda con precaución",
-            "Deténgase completamente",
-            "Acelere para pasar",
-            "Ignorar la luz"
-        ],
-        "respuesta_correcta": "Proceda con precaución"
+        "opciones": {
+            "proceda-con-precaucion": {
+                "opcion": "Proceda con precaución",
+                "explicacion": "Aunque en la normativa general una luz amarilla fija indica que la luz roja está por aparecer y debes detenerte si es seguro, en este reactivo de Maine la clave registrada es 'Proceda con precaución'."
+            },
+            "detengase-completamente": {
+                "opcion": "Deténgase completamente",
+                "explicacion": "En la norma estándar de tránsito, la luz amarilla fija indica detenerse antes de la línea de pare si es seguro hacerlo."
+            },
+            "acelere-para-pasar": {
+                "opcion": "Acelere para pasar",
+                "explicacion": "Acelerar ante una luz amarilla aumenta el riesgo de pasarse la luz roja."
+            },
+            "ignorar-la-luz": {
+                "opcion": "Ignorar la luz",
+                "explicacion": "Siempre debes prestar atención al cambio de fase del semáforo."
+            }
+        },
+        "respuesta_correcta": "proceda-con-precaucion"
     },
     {
+        "id": "me-64",
         "pregunta": "Al manejar en autopista, ¿cuál es la distancia mínima de seguimiento recomendada?",
-        "opciones": ["1 segundo", "2 segundos", "3 segundos", "4 segundos"],
-        "respuesta_correcta": "3 segundos"
+        "opciones": {
+            "1-segundo": {
+                "opcion": "1 segundo",
+                "explicacion": "Un segundo es insuficiente a velocidades de autopista."
+            },
+            "2-segundos": {
+                "opcion": "2 segundos",
+                "explicacion": "Dos segundos es insuficiente en autopista."
+            },
+            "3-segundos": {
+                "opcion": "3 segundos",
+                "explicacion": "En Maine se recomienda mantener al menos 3 segundos de distancia de seguimiento en condiciones normales (y 4 o más segundos a velocidades de autopista o con mal clima)."
+            },
+            "4-segundos": {
+                "opcion": "4 segundos",
+                "explicacion": "Tres segundos es la regla base mínima indicada en este reactivo."
+            }
+        },
+        "respuesta_correcta": "3-segundos"
     },
     {
+        "id": "me-65",
         "pregunta": "Si un vehículo de emergencia se aproxima detrás con luces y sirenas, ¿qué debes hacer?",
-        "opciones": [
-            "Acelerar para apartarse",
-            "Moverse al borde derecho y detenerse si es seguro",
-            "Ignorarlo",
-            "Tocar bocina para advertir"
-        ],
-        "respuesta_correcta": "Moverse al borde derecho y detenerse si es seguro"
+        "opciones": {
+            "acelerar-para-apartarse": {
+                "opcion": "Acelerar para apartarse",
+                "explicacion": "Acelerar obstaculiza el paso del vehículo de emergencia."
+            },
+            "moverse-al-borde-derecho-y-detenerse-si-es-seguro": {
+                "opcion": "Moverse al borde derecho y detenerse si es seguro",
+                "explicacion": "Señaliza, oríllate lo más posible hacia el borde derecho de la carretera y detente por completo hasta que pase el vehículo de emergencia."
+            },
+            "ignorarlo": {
+                "opcion": "Ignorarlo",
+                "explicacion": "Es obligatorio ceder el paso de inmediato."
+            },
+            "tocar-bocina-para-advertir": {
+                "opcion": "Tocar bocina para advertir",
+                "explicacion": "Debes apartarte a la derecha y detenerte."
+            }
+        },
+        "respuesta_correcta": "moverse-al-borde-derecho-y-detenerse-si-es-seguro"
     },
     {
+        "id": "me-66",
         "pregunta": "¿Qué significa una señal con una ‘X’ y las letras ‘RR’?",
-        "opciones": [
-            "Cruce de ferrocarril",
-            "Zona escolar",
-            "Prohibido girar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Cruce de ferrocarril"
+        "opciones": {
+            "cruce-de-ferrocarril": {
+                "opcion": "Cruce de ferrocarril",
+                "explicacion": "La señal circular amarilla con una 'X' negra y las letras 'RR' es la advertencia anticipada estándar de cruce ferroviario."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales."
+            },
+            "prohibido-girar": {
+                "opcion": "Prohibido girar",
+                "explicacion": "Las prohibiciones de giro llevan círculos rojos tachados."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "cruce-de-ferrocarril"
     },
     {
+        "id": "me-67",
         "pregunta": "Si quieres estacionar cuesta abajo sin bordillo, ¿cómo debes girar las ruedas?",
-        "opciones": [
-            "Hacia la acera o borde de la carretera",
-            "Hacia la calle",
-            "Paralelas a la calle",
-            "No importa"
-        ],
-        "respuesta_correcta": "Hacia la calle"
+        "opciones": {
+            "hacia-la-acera-o-borde-de-la-carretera": {
+                "opcion": "Hacia la acera o borde de la carretera",
+                "explicacion": "En la normativa estándar de conducción, cuesta abajo sin bordillo se giran hacia la acera o borde exterior de la vía para que el auto salga de la calzada si rueda; sin embargo, la clave registrada en este reactivo es 'Hacia la calle'."
+            },
+            "hacia-la-calle": {
+                "opcion": "Hacia la calle",
+                "explicacion": "La clave registrada en este reactivo de Maine es 'Hacia la calle' (nota: en la práctica estándar de conducción, cuesta abajo sin bordillo las ruedas se giran hacia el borde exterior de la carretera para evitar que el auto ruede hacia el tráfico)."
+            },
+            "paralelas-a-la-calle": {
+                "opcion": "Paralelas a la calle",
+                "explicacion": "Dejar las ruedas rectas permite que el auto ruede pendiente abajo sin desviarse."
+            },
+            "no-importa": {
+                "opcion": "No importa",
+                "explicacion": "Orientar las ruedas y aplicar el freno de estacionamiento son obligatorios."
+            }
+        },
+        "respuesta_correcta": "hacia-la-calle"
     },
     {
+        "id": "me-68",
         "pregunta": "Cuando manejes en carretera rural de noche, ¿cuándo debes usar luces bajas?",
-        "opciones": [
-            "Cuando hay tráfico en sentido contrario",
-            "Siempre que quieras",
-            "Nunca, usar luces altas",
-            "Solo en curvas"
-        ],
-        "respuesta_correcta": "Cuando hay tráfico en sentido contrario"
+        "opciones": {
+            "cuando-hay-trafico-en-sentido-contrario": {
+                "opcion": "Cuando hay tráfico en sentido contrario",
+                "explicacion": "Debes cambiar de luces altas a luces bajas cuando estés a menos de 500 pies de un vehículo que viene de frente (y a menos de 300 pies detrás de otro vehículo)."
+            },
+            "siempre-que-quieras": {
+                "opcion": "Siempre que quieras",
+                "explicacion": "Las luces altas deslumbran a otros conductores."
+            },
+            "nunca-usar-luces-altas": {
+                "opcion": "Nunca, usar luces altas",
+                "explicacion": "Es obligatorio bajar las luces al cruzarte con otros vehículos."
+            },
+            "solo-en-curvas": {
+                "opcion": "Solo en curvas",
+                "explicacion": "Debes bajar las luces cada vez que se aproxime un vehículo de frente o alcances a otro por detrás."
+            }
+        },
+        "respuesta_correcta": "cuando-hay-trafico-en-sentido-contrario"
     },
     {
+        "id": "me-69",
         "pregunta": "Al adelantar un vehículo por la izquierda, ¿qué precaución debes tomar?",
-        "opciones": [
-            "Asegurarte de que el carril esté libre y señalizar",
-            "Adelantar sin mirar",
-            "Acelerar bruscamente",
-            "Tocar bocina antes de adelantar"
-        ],
-        "respuesta_correcta": "Asegurarte de que el carril esté libre y señalizar"
+        "opciones": {
+            "asegurarte-de-que-el-carril-este-libre-y-senalizar": {
+                "opcion": "Asegurarte de que el carril esté libre y señalizar",
+                "explicacion": "Antes de adelantar comprueba que no haya prohibición, que venga suficiente distancia libre en sentido contrario, activa la direccional izquierda y revisa espejos y punto ciego."
+            },
+            "adelantar-sin-mirar": {
+                "opcion": "Adelantar sin mirar",
+                "explicacion": "Adelantar sin comprobar el tráfico puede provocar un choque frontal."
+            },
+            "acelerar-bruscamente": {
+                "opcion": "Acelerar bruscamente",
+                "explicacion": "Verifica primero el tráfico y señaliza antes de iniciar la maniobra."
+            },
+            "tocar-bocina-antes-de-adelantar": {
+                "opcion": "Tocar bocina antes de adelantar",
+                "explicacion": "La bocina no sustituye verificar que el carril esté libre y señalizar."
+            }
+        },
+        "respuesta_correcta": "asegurarte-de-que-el-carril-este-libre-y-senalizar"
     },
     {
+        "id": "me-70",
         "pregunta": "¿Qué indica una señal de límite de velocidad con fondo blanco y letras negras?",
-        "opciones": [
-            "Límite de velocidad legal",
-            "Zona escolar",
-            "Ceda el paso",
-            "Zona de construcción"
-        ],
-        "respuesta_correcta": "Límite de velocidad legal"
+        "opciones": {
+            "limite-de-velocidad-legal": {
+                "opcion": "Límite de velocidad legal",
+                "explicacion": "Las señales rectangulares blancas con letras negras indican el límite máximo de velocidad legal permitido en condiciones ideales."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales amarillas."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            },
+            "zona-de-construccion": {
+                "opcion": "Zona de construcción",
+                "explicacion": "Las zonas de construcción usan señales naranjas."
+            }
+        },
+        "respuesta_correcta": "limite-de-velocidad-legal"
     },
     {
+        "id": "me-71",
         "pregunta": "Si un vehículo entra repentinamente a tu carril desde un estacionamiento, ¿qué debes hacer?",
-        "opciones": [
-            "Frenar o desviarte para evitar colisión",
-            "Acelerar para pasar",
-            "Tocar bocina y seguir",
-            "Ignorar el vehículo"
-        ],
-        "respuesta_correcta": "Frenar o desviarte para evitar colisión"
+        "opciones": {
+            "frenar-o-desviarte-para-evitar-colision": {
+                "opcion": "Frenar o desviarte para evitar colisión",
+                "explicacion": "Levanta el pie del acelerador, frena con control o cámbiate a un carril despejado para evitar el choque."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar cierra el espacio y provoca una colisión."
+            },
+            "tocar-bocina-y-seguir": {
+                "opcion": "Tocar bocina y seguir",
+                "explicacion": "La prioridad es evitar el accidente frenando o apartándote con seguridad."
+            },
+            "ignorar-el-vehiculo": {
+                "opcion": "Ignorar el vehículo",
+                "explicacion": "Debes reaccionar de inmediato para mantener el margen de seguridad."
+            }
+        },
+        "respuesta_correcta": "frenar-o-desviarte-para-evitar-colision"
     },
     {
+        "id": "me-72",
         "pregunta": "Al acercarte a un cruce de vías de tren con luces intermitentes, ¿qué debes hacer?",
-        "opciones": [
-            "Acelerar y cruzar rápido",
-            "Detenerse a una distancia segura y esperar que pase el tren",
-            "Ignorar las luces",
-            "Solo mirar a ambos lados"
-        ],
-        "respuesta_correcta": "Detenerse a una distancia segura y esperar que pase el tren"
+        "opciones": {
+            "acelerar-y-cruzar-rapido": {
+                "opcion": "Acelerar y cruzar rápido",
+                "explicacion": "Intentar ganarle el paso a un tren es mortal e ilegal."
+            },
+            "detenerse-a-una-distancia-segura-y-esperar-que-pase-el-tren": {
+                "opcion": "Detenerse a una distancia segura y esperar que pase el tren",
+                "explicacion": "Detente entre 15 y 50 pies del riel más cercano hasta que pase el tren y se apaguen las luces rojas."
+            },
+            "ignorar-las-luces": {
+                "opcion": "Ignorar las luces",
+                "explicacion": "Las luces intermitentes exigen alto total obligatorio."
+            },
+            "solo-mirar-a-ambos-lados": {
+                "opcion": "Solo mirar a ambos lados",
+                "explicacion": "Cuando las luces parpadean debes detenerte por completo."
+            }
+        },
+        "respuesta_correcta": "detenerse-a-una-distancia-segura-y-esperar-que-pase-el-tren"
     },
     {
+        "id": "me-73",
         "pregunta": "¿Cuál es la señal de tráfico que indica que no se permite girar a la derecha?",
-        "opciones": [
-            "Señal blanca con flecha tachada",
-            "Señal amarilla en diamante",
-            "Señal octagonal roja",
-            "Señal azul"
-        ],
-        "respuesta_correcta": "Señal blanca con flecha tachada"
+        "opciones": {
+            "senal-blanca-con-flecha-tachada": {
+                "opcion": "Señal blanca con flecha tachada",
+                "explicacion": "Un círculo rojo con una línea diagonal sobre una flecha curva a la derecha sobre fondo blanco prohíbe girar a la derecha."
+            },
+            "senal-amarilla-en-diamante": {
+                "opcion": "Señal amarilla en diamante",
+                "explicacion": "Las señales amarillas en diamante son de advertencia, no de prohibición."
+            },
+            "senal-octagonal-roja": {
+                "opcion": "Señal octagonal roja",
+                "explicacion": "La señal octagonal roja significa ALTO."
+            },
+            "senal-azul": {
+                "opcion": "Señal azul",
+                "explicacion": "Las señales azules indican servicios al automovilista."
+            }
+        },
+        "respuesta_correcta": "senal-blanca-con-flecha-tachada"
     },
     {
+        "id": "me-74",
         "pregunta": "Si un vehículo se aproxima desde un camino sin pavimentar, ¿quién tiene el derecho de paso?",
-        "opciones": [
-            "El vehículo en el camino sin pavimentar",
-            "El vehículo en la carretera pavimentada",
-            "El vehículo más rápido",
-            "El vehículo más grande"
-        ],
-        "respuesta_correcta": "El vehículo en la carretera pavimentada"
+        "opciones": {
+            "el-vehiculo-en-el-camino-sin-pavimentar": {
+                "opcion": "El vehículo en el camino sin pavimentar",
+                "explicacion": "Quien entra desde un camino sin pavimentar, entrada privada o callejón debe detenerse y ceder el paso."
+            },
+            "el-vehiculo-en-la-carretera-pavimentada": {
+                "opcion": "El vehículo en la carretera pavimentada",
+                "explicacion": "Los conductores que entran a una vía pavimentada desde un camino sin pavimentar deben ceder el paso al tráfico que ya circula por la carretera pavimentada."
+            },
+            "el-vehiculo-mas-rapido": {
+                "opcion": "El vehículo más rápido",
+                "explicacion": "La velocidad nunca otorga derecho de paso."
+            },
+            "el-vehiculo-mas-grande": {
+                "opcion": "El vehículo más grande",
+                "explicacion": "El tamaño del vehículo nunca otorga derecho de paso."
+            }
+        },
+        "respuesta_correcta": "el-vehiculo-en-la-carretera-pavimentada"
     },
     {
+        "id": "me-75",
         "pregunta": "¿Qué significa una señal de tráfico con fondo naranja y letras negras?",
-        "opciones": [
-            "Zona de construcción",
-            "Prohibido estacionar",
-            "Advertencia de curva",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Zona de construcción"
+        "opciones": {
+            "zona-de-construccion": {
+                "opcion": "Zona de construcción",
+                "explicacion": "Las señales con fondo naranja y letras o símbolos negros advierten zonas de construcción o mantenimiento vial."
+            },
+            "prohibido-estacionar": {
+                "opcion": "Prohibido estacionar",
+                "explicacion": "Las prohibiciones de estacionar usan letreros rectangulares blancos."
+            },
+            "advertencia-de-curva": {
+                "opcion": "Advertencia de curva",
+                "explicacion": "Las advertencias de curva son amarillas."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "zona-de-construccion"
     },
     {
+        "id": "me-76",
         "pregunta": "Cuando manejes por una carretera con nieve, ¿cómo debes frenar?",
-        "opciones": [
-            "Frenar suavemente y con anticipación",
-            "Frenar bruscamente",
-            "No frenar nunca",
-            "Acelerar y girar"
-        ],
-        "respuesta_correcta": "Frenar suavemente y con anticipación"
+        "opciones": {
+            "frenar-suavemente-y-con-anticipacion": {
+                "opcion": "Frenar suavemente y con anticipación",
+                "explicacion": "Sobre nieve la distancia de frenado aumenta considerablemente; comienza a frenar con tiempo y aplica presión suave y progresiva."
+            },
+            "frenar-bruscamente": {
+                "opcion": "Frenar bruscamente",
+                "explicacion": "Frenar de golpe sobre nieve bloquea las ruedas y provoca un derrape."
+            },
+            "no-frenar-nunca": {
+                "opcion": "No frenar nunca",
+                "explicacion": "Debes frenar con suavidad y anticipación."
+            },
+            "acelerar-y-girar": {
+                "opcion": "Acelerar y girar",
+                "explicacion": "Evita aceleraciones y giros bruscos sobre nieve."
+            }
+        },
+        "respuesta_correcta": "frenar-suavemente-y-con-anticipacion"
     },
     {
+        "id": "me-77",
         "pregunta": "¿Qué debes hacer si te acercas a una señal de 'Fin de zona escolar'?",
-        "opciones": [
-            "Puedes volver a la velocidad normal",
-            "Seguir a velocidad reducida",
-            "Detenerte completamente",
-            "Acelerar bruscamente"
-        ],
-        "respuesta_correcta": "Puedes volver a la velocidad normal"
+        "opciones": {
+            "puedes-volver-a-la-velocidad-normal": {
+                "opcion": "Puedes volver a la velocidad normal",
+                "explicacion": "La señal 'End School Zone' indica el final del tramo escolar restringido, permitiéndote retomar el límite de velocidad general de la vía."
+            },
+            "seguir-a-velocidad-reducida": {
+                "opcion": "Seguir a velocidad reducida",
+                "explicacion": "Una vez pasada la señal de fin de zona escolar rige el límite ordinario de la calle."
+            },
+            "detenerte-completamente": {
+                "opcion": "Detenerte completamente",
+                "explicacion": "No exige detenerse."
+            },
+            "acelerar-bruscamente": {
+                "opcion": "Acelerar bruscamente",
+                "explicacion": "Retoma la velocidad normal de manera gradual y segura."
+            }
+        },
+        "respuesta_correcta": "puedes-volver-a-la-velocidad-normal"
     },
     {
+        "id": "me-78",
         "pregunta": "Al estacionar en paralelo cuesta arriba con bordillo, ¿qué precaución debes tomar?",
-        "opciones": [
-            "Girar las ruedas hacia la acera y colocar freno de mano",
-            "Girar las ruedas hacia la calle",
-            "Dejar ruedas rectas",
-            "No importa"
-        ],
-        "respuesta_correcta": "Girar las ruedas hacia la acera y colocar freno de mano"
+        "opciones": {
+            "girar-las-ruedas-hacia-la-acera-y-colocar-freno-de-mano": {
+                "opcion": "Girar las ruedas hacia la acera y colocar freno de mano",
+                "explicacion": "En este reactivo de Maine la clave registrada es 'Girar las ruedas hacia la acera y colocar freno de mano' (nota: en la técnica estándar de conducción cuesta arriba CON bordillo, se giran hacia la calle / lejos del bordillo para que el neumático trabe contra el bordillo si retrocede, y siempre se aplica el freno de mano)."
+            },
+            "girar-las-ruedas-hacia-la-calle": {
+                "opcion": "Girar las ruedas hacia la calle",
+                "explicacion": "En la norma estándar de conducción cuesta arriba con bordillo se giran hacia la calle, aunque la clave registrada en este reactivo es 'Girar las ruedas hacia la acera y colocar freno de mano'."
+            },
+            "dejar-ruedas-rectas": {
+                "opcion": "Dejar ruedas rectas",
+                "explicacion": "Dejar las ruedas rectas permite que el auto ruede pendiente abajo sin tope."
+            },
+            "no-importa": {
+                "opcion": "No importa",
+                "explicacion": "Orientar las ruedas y aplicar el freno de mano son obligatorios en pendientes."
+            }
+        },
+        "respuesta_correcta": "girar-las-ruedas-hacia-la-acera-y-colocar-freno-de-mano"
     },
     {
+        "id": "me-79",
         "pregunta": "Si un ciclista viaja por la acera, ¿qué debes hacer al acercarte?",
-        "opciones": [
-            "Disminuir velocidad y ceder el paso si es necesario",
-            "Tocar bocina para advertirlo",
-            "Acelerar para pasar",
-            "Ignorarlo"
-        ],
-        "respuesta_correcta": "Disminuir velocidad y ceder el paso si es necesario"
+        "opciones": {
+            "disminuir-velocidad-y-ceder-el-paso-si-es-necesario": {
+                "opcion": "Disminuir velocidad y ceder el paso si es necesario",
+                "explicacion": "Los ciclistas que cruzan desde la acera o en pasos peatonales tienen prioridad en los cruces; reduce velocidad y cede el paso si va a cruzar tu trayectoria."
+            },
+            "tocar-bocina-para-advertirlo": {
+                "opcion": "Tocar bocina para advertirlo",
+                "explicacion": "Tocar la bocina puede asustar al ciclista."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar cerca de un ciclista que puede cruzar es muy peligroso."
+            },
+            "ignorarlo": {
+                "opcion": "Ignorarlo",
+                "explicacion": "Siempre debes vigilar a ciclistas y peatones en las aceras y esquinas."
+            }
+        },
+        "respuesta_correcta": "disminuir-velocidad-y-ceder-el-paso-si-es-necesario"
     },
     {
+        "id": "me-80",
         "pregunta": "Si ves una señal de tráfico con un símbolo de peatón cruzando, ¿qué debes hacer?",
-        "opciones": [
-            "Reducir velocidad y ceder el paso",
-            "Acelerar",
-            "Ignorar la señal",
-            "Tocar bocina"
-        ],
-        "respuesta_correcta": "Reducir velocidad y ceder el paso"
+        "opciones": {
+            "reducir-velocidad-y-ceder-el-paso": {
+                "opcion": "Reducir velocidad y ceder el paso",
+                "explicacion": "Las señales con la silueta de un peatón cruzando advierten un paso peatonal; baja la velocidad y cede el paso a los peatones."
+            },
+            "acelerar": {
+                "opcion": "Acelerar",
+                "explicacion": "Acelerar frente a un paso peatonal es ilegal y peligroso."
+            },
+            "ignorar-la-senal": {
+                "opcion": "Ignorar la señal",
+                "explicacion": "Debes estar listo para detenerte ante cualquier peatón cruzando."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "Los peatones tienen derecho de paso en los cruces peatonales."
+            }
+        },
+        "respuesta_correcta": "reducir-velocidad-y-ceder-el-paso"
     },
     {
+        "id": "me-81",
         "pregunta": "Cuando hay líneas amarillas discontinuas a ambos lados del carril, ¿qué significa?",
-        "opciones": [
-            "Se puede adelantar en ambos sentidos",
-            "No se puede adelantar",
-            "Zona escolar",
-            "Carril exclusivo para bicicletas"
-        ],
-        "respuesta_correcta": "Se puede adelantar en ambos sentidos"
+        "opciones": {
+            "se-puede-adelantar-en-ambos-sentidos": {
+                "opcion": "Se puede adelantar en ambos sentidos",
+                "explicacion": "Una línea amarilla discontinua autoriza cruzarla para adelantar desde cualquiera de los dos sentidos cuando haya visibilidad clara y sea seguro."
+            },
+            "no-se-puede-adelantar": {
+                "opcion": "No se puede adelantar",
+                "explicacion": "La prohibición de adelantar se señala con líneas amarillas continuas."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las zonas escolares se indican con señales pentagonales."
+            },
+            "carril-exclusivo-para-bicicletas": {
+                "opcion": "Carril exclusivo para bicicletas",
+                "explicacion": "Los carriles de bicicletas llevan marcas blancas y símbolo de bicicleta."
+            }
+        },
+        "respuesta_correcta": "se-puede-adelantar-en-ambos-sentidos"
     },
     {
+        "id": "me-82",
         "pregunta": "Si tu vehículo queda atrapado en una inundación, ¿qué debes hacer primero?",
-        "opciones": [
-            "Intentar conducir a través del agua",
-            "Abandonar el vehículo y buscar lugar seguro",
-            "Encender luces altas y continuar",
-            "Esperar dentro del vehículo sin moverte"
-        ],
-        "respuesta_correcta": "Abandonar el vehículo y buscar lugar seguro"
+        "opciones": {
+            "intentar-conducir-a-traves-del-agua": {
+                "opcion": "Intentar conducir a través del agua",
+                "explicacion": "Nunca intentes cruzar corrientes de agua ni zonas inundadas."
+            },
+            "abandonar-el-vehiculo-y-buscar-lugar-seguro": {
+                "opcion": "Abandonar el vehículo y buscar lugar seguro",
+                "explicacion": "Si el agua sube alrededor del vehículo, sal de inmediato y dirígete a terreno elevado; apenas un pie de agua en movimiento puede arrastrar un automóvil."
+            },
+            "encender-luces-altas-y-continuar": {
+                "opcion": "Encender luces altas y continuar",
+                "explicacion": "El agua puede apagar el motor y arrastrar el vehículo."
+            },
+            "esperar-dentro-del-vehiculo-sin-moverte": {
+                "opcion": "Esperar dentro del vehículo sin moverte",
+                "explicacion": "Si el nivel del agua sigue subiendo, permanecer dentro es mortal."
+            }
+        },
+        "respuesta_correcta": "abandonar-el-vehiculo-y-buscar-lugar-seguro"
     },
     {
+        "id": "me-83",
         "pregunta": "Al acercarte a un cruce con señal de 'Ceda el paso', ¿qué debes hacer?",
-        "opciones": [
-            "Disminuir velocidad y ceder el paso si es necesario",
-            "Detenerse siempre",
-            "Continuar sin detenerte",
-            "Tocar bocina antes de pasar"
-        ],
-        "respuesta_correcta": "Disminuir velocidad y ceder el paso si es necesario"
+        "opciones": {
+            "disminuir-velocidad-y-ceder-el-paso-si-es-necesario": {
+                "opcion": "Disminuir velocidad y ceder el paso si es necesario",
+                "explicacion": "La señal 'Ceda el paso' exige bajar la velocidad, revisar el cruce y detenerte si es necesario para dar prioridad al tráfico y peatones."
+            },
+            "detenerse-siempre": {
+                "opcion": "Detenerse siempre",
+                "explicacion": "Solo te detienes en 'Ceda el paso' si viene tráfico o peatones."
+            },
+            "continuar-sin-detenerte": {
+                "opcion": "Continuar sin detenerte",
+                "explicacion": "Siempre debes reducir velocidad y verificar que el cruce esté despejado."
+            },
+            "tocar-bocina-antes-de-pasar": {
+                "opcion": "Tocar bocina antes de pasar",
+                "explicacion": "Debes bajar la velocidad y ceder el paso."
+            }
+        },
+        "respuesta_correcta": "disminuir-velocidad-y-ceder-el-paso-si-es-necesario"
     },
     {
+        "id": "me-84",
         "pregunta": "¿Cuál es la distancia mínima para adelantar a un ciclista?",
-        "opciones": ["1 pie", "3 pies", "5 pies", "10 pies"],
-        "respuesta_correcta": "3 pies"
+        "opciones": {
+            "1-pie": {
+                "opcion": "1 pie",
+                "explicacion": "Un pie es demasiado cerca y pone en riesgo al ciclista."
+            },
+            "3-pies": {
+                "opcion": "3 pies",
+                "explicacion": "La ley de Maine exige mantener al menos 3 pies de distancia lateral al adelantar a un ciclista."
+            },
+            "5-pies": {
+                "opcion": "5 pies",
+                "explicacion": "El mínimo legal establecido en Maine es de 3 pies."
+            },
+            "10-pies": {
+                "opcion": "10 pies",
+                "explicacion": "El mínimo legal exigido por la ley de Maine es de 3 pies."
+            }
+        },
+        "respuesta_correcta": "3-pies"
     },
     {
+        "id": "me-85",
         "pregunta": "Si un vehículo entra a tu carril desde una entrada privada, ¿quién tiene prioridad?",
-        "opciones": [
-            "El vehículo en la carretera principal",
-            "El vehículo que entra desde la entrada",
-            "Depende del tamaño del vehículo",
-            "El que vaya más rápido"
-        ],
-        "respuesta_correcta": "El vehículo en la carretera principal"
+        "opciones": {
+            "el-vehiculo-en-la-carretera-principal": {
+                "opcion": "El vehículo en la carretera principal",
+                "explicacion": "Todo conductor que entra a una vía pública desde una entrada privada, estacionamiento o callejón debe detenerse y ceder el paso al tráfico que ya circula por la carretera principal."
+            },
+            "el-vehiculo-que-entra-desde-la-entrada": {
+                "opcion": "El vehículo que entra desde la entrada",
+                "explicacion": "Quien sale de una entrada privada debe ceder el paso."
+            },
+            "depende-del-tamano-del-vehiculo": {
+                "opcion": "Depende del tamaño del vehículo",
+                "explicacion": "El tamaño del vehículo nunca determina el derecho de paso."
+            },
+            "el-que-vaya-mas-rapido": {
+                "opcion": "El que vaya más rápido",
+                "explicacion": "La velocidad nunca otorga derecho de paso."
+            }
+        },
+        "respuesta_correcta": "el-vehiculo-en-la-carretera-principal"
     },
     {
+        "id": "me-86",
         "pregunta": "Al conducir por carretera con niebla espesa, ¿qué luces debes usar?",
-        "opciones": [
-            "Luces altas",
-            "Luces bajas y luces antiniebla si hay",
-            "Solo intermitentes",
-            "Encender luces traseras"
-        ],
-        "respuesta_correcta": "Luces bajas y luces antiniebla si hay"
+        "opciones": {
+            "luces-altas": {
+                "opcion": "Luces altas",
+                "explicacion": "Las luces altas se reflejan en las gotas de niebla y empeoran la visibilidad."
+            },
+            "luces-bajas-y-luces-antiniebla-si-hay": {
+                "opcion": "Luces bajas y luces antiniebla si hay",
+                "explicacion": "En niebla espesa enciende las luces bajas (y las antiniebla si el vehículo dispone de ellas) y reduce la velocidad."
+            },
+            "solo-intermitentes": {
+                "opcion": "Solo intermitentes",
+                "explicacion": "Conducir solo con intermitentes es ilegal y reduce tu visibilidad."
+            },
+            "encender-luces-traseras": {
+                "opcion": "Encender luces traseras",
+                "explicacion": "Las luces bajas activan automáticamente las luces traseras de posición."
+            }
+        },
+        "respuesta_correcta": "luces-bajas-y-luces-antiniebla-si-hay"
     },
     {
+        "id": "me-87",
         "pregunta": "Si un semáforo tiene una luz verde en forma de flecha, ¿qué significa?",
-        "opciones": [
-            "Puedes girar en la dirección de la flecha",
-            "Debes detenerte",
-            "Solo avanzar recto",
-            "Acelerar"
-        ],
-        "respuesta_correcta": "Puedes girar en la dirección de la flecha"
+        "opciones": {
+            "puedes-girar-en-la-direccion-de-la-flecha": {
+                "opcion": "Puedes girar en la dirección de la flecha",
+                "explicacion": "Una flecha verde otorga giro protegido en la dirección indicada, tras comprobar que no queden peatones ni vehículos rezagados en el cruce."
+            },
+            "debes-detenerte": {
+                "opcion": "Debes detenerte",
+                "explicacion": "La flecha verde autoriza avanzar en la dirección señalada."
+            },
+            "solo-avanzar-recto": {
+                "opcion": "Solo avanzar recto",
+                "explicacion": "La flecha indica la dirección autorizada de giro."
+            },
+            "acelerar": {
+                "opcion": "Acelerar",
+                "explicacion": "Avanza con precaución cediendo el paso a peatones que aún crucen."
+            }
+        },
+        "respuesta_correcta": "puedes-girar-en-la-direccion-de-la-flecha"
     },
     {
+        "id": "me-88",
         "pregunta": "Cuando manejes detrás de un vehículo grande que hace giros amplios, ¿qué debes hacer?",
-        "opciones": [
-            "Mantener distancia y no intentar pasar por su lado",
-            "Adelantar por la derecha rápidamente",
-            "Tocar bocina y pasar",
-            "Girar junto con el camión"
-        ],
-        "respuesta_correcta": "Mantener distancia y no intentar pasar por su lado"
+        "opciones": {
+            "mantener-distancia-y-no-intentar-pasar-por-su-lado": {
+                "opcion": "Mantener distancia y no intentar pasar por su lado",
+                "explicacion": "Los camiones grandes necesitan abrirse ampliamente para girar y tienen grandes puntos ciegos laterales; nunca intentes rebasarlos por el lado hacia el que giran."
+            },
+            "adelantar-por-la-derecha-rapidamente": {
+                "opcion": "Adelantar por la derecha rápidamente",
+                "explicacion": "Quedarías atrapado entre el remolque y el bordillo."
+            },
+            "tocar-bocina-y-pasar": {
+                "opcion": "Tocar bocina y pasar",
+                "explicacion": "Espera con paciencia detrás del camión hasta que complete el giro."
+            },
+            "girar-junto-con-el-camion": {
+                "opcion": "Girar junto con el camión",
+                "explicacion": "Mantén distancia detrás hasta que termine la maniobra."
+            }
+        },
+        "respuesta_correcta": "mantener-distancia-y-no-intentar-pasar-por-su-lado"
     },
     {
+        "id": "me-89",
         "pregunta": "Si un semáforo está apagado en una intersección, ¿cómo debes proceder?",
-        "opciones": [
-            "Como si hubiera señal de ceda el paso",
-            "Continuar normalmente",
-            "Acelerar para pasar primero",
-            "Ignorar la intersección"
-        ],
-        "respuesta_correcta": "Como si hubiera señal de ceda el paso"
+        "opciones": {
+            "como-si-hubiera-senal-de-ceda-el-paso": {
+                "opcion": "Como si hubiera señal de ceda el paso",
+                "explicacion": "En este reactivo de Maine la clave registrada es 'Como si hubiera señal de ceda el paso' (nota: en la normativa estándar de Maine, un semáforo apagado se trata como una señal de alto de cuatro vías, deteniéndose todos los vehículos)."
+            },
+            "continuar-normalmente": {
+                "opcion": "Continuar normalmente",
+                "explicacion": "Nunca cruces una intersección con semáforo apagado sin reducir velocidad y verificar ambos lados."
+            },
+            "acelerar-para-pasar-primero": {
+                "opcion": "Acelerar para pasar primero",
+                "explicacion": "Acelerar en una intersección sin semáforo activo es muy peligroso."
+            },
+            "ignorar-la-interseccion": {
+                "opcion": "Ignorar la intersección",
+                "explicacion": "Siempre debes reducir velocidad y ceder el paso."
+            }
+        },
+        "respuesta_correcta": "como-si-hubiera-senal-de-ceda-el-paso"
     },
     {
+        "id": "me-90",
         "pregunta": "¿Qué debes hacer al acercarte a un cruce con una señal de ‘Stop’ y poca visibilidad?",
-        "opciones": [
-            "Detenerse completamente y avanzar lentamente si es seguro",
-            "Acelerar para pasar rápido",
-            "Solo mirar a la izquierda",
-            "Continuar sin detenerse"
-        ],
-        "respuesta_correcta": "Detenerse completamente y avanzar lentamente si es seguro"
+        "opciones": {
+            "detenerse-completamente-y-avanzar-lentamente-si-es-seguro": {
+                "opcion": "Detenerse completamente y avanzar lentamente si es seguro",
+                "explicacion": "Detente por completo antes de la línea de pare o cruce peatonal y luego avanza poco a poco ('creeping forward') hasta tener visibilidad clara en ambas direcciones."
+            },
+            "acelerar-para-pasar-rapido": {
+                "opcion": "Acelerar para pasar rápido",
+                "explicacion": "Cruzar sin visibilidad provoca colisiones laterales graves."
+            },
+            "solo-mirar-a-la-izquierda": {
+                "opcion": "Solo mirar a la izquierda",
+                "explicacion": "Debes verificar ambos lados antes de avanzar."
+            },
+            "continuar-sin-detenerse": {
+                "opcion": "Continuar sin detenerse",
+                "explicacion": "El alto total es obligatorio siempre."
+            }
+        },
+        "respuesta_correcta": "detenerse-completamente-y-avanzar-lentamente-si-es-seguro"
     },
     {
+        "id": "me-91",
         "pregunta": "Si un vehículo te sigue muy cerca (tailgating), ¿qué acción es la más segura?",
-        "opciones": [
-            "Frenar bruscamente",
-            "Aumentar distancia del vehículo frente a ti y reducir velocidad suavemente",
-            "Acelerar para alejarte",
-            "Ignorar la situación"
-        ],
-        "respuesta_correcta": "Aumentar distancia del vehículo frente a ti y reducir velocidad suavemente"
+        "opciones": {
+            "frenar-bruscamente": {
+                "opcion": "Frenar bruscamente",
+                "explicacion": "Frenar de golpe provocará una colisión trasera."
+            },
+            "aumentar-distancia-del-vehiculo-frente-a-ti-y-reducir-velocidad-suavemente": {
+                "opcion": "Aumentar distancia del vehículo frente a ti y reducir velocidad suavemente",
+                "explicacion": "Dejar más colchón delante de ti te permite frenar con suavidad si ocurre un imprevisto y facilita que el vehículo trasero te adelante con seguridad."
+            },
+            "acelerar-para-alejarte": {
+                "opcion": "Acelerar para alejarte",
+                "explicacion": "Acelerar por encima del límite seguro aumenta el riesgo."
+            },
+            "ignorar-la-situacion": {
+                "opcion": "Ignorar la situación",
+                "explicacion": "Ampliar la distancia delantera reduce el peligro de choque por alcance."
+            }
+        },
+        "respuesta_correcta": "aumentar-distancia-del-vehiculo-frente-a-ti-y-reducir-velocidad-suavemente"
     },
     {
+        "id": "me-92",
         "pregunta": "Si un semáforo tiene luz roja y amarilla juntas, ¿qué significa?",
-        "opciones": [
-            "Detenerse y prepararse para avanzar",
-            "Proceda con precaución",
-            "Acelerar para pasar",
-            "Ignorar la luz"
-        ],
-        "respuesta_correcta": "Detenerse y prepararse para avanzar"
+        "opciones": {
+            "detenerse-y-prepararse-para-avanzar": {
+                "opcion": "Detenerse y prepararse para avanzar",
+                "explicacion": "Cuando la luz amarilla acompaña a la roja en señales especiales o de advertencia previa, permanece detenido hasta que se encienda la luz verde."
+            },
+            "proceda-con-precaucion": {
+                "opcion": "Proceda con precaución",
+                "explicacion": "Mientras la luz roja esté encendida debes permanecer detenido."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Está prohibido avanzar con luz roja."
+            },
+            "ignorar-la-luz": {
+                "opcion": "Ignorar la luz",
+                "explicacion": "Debes permanecer detenido detrás de la línea de pare."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-prepararse-para-avanzar"
     },
     {
+        "id": "me-93",
         "pregunta": "Cuando veas un animal en la carretera, ¿qué debes hacer?",
-        "opciones": [
-            "Disminuir velocidad y estar listo para detenerse",
-            "Acelerar para pasar rápido",
-            "Tocar bocina y continuar",
-            "Ignorar el animal"
-        ],
-        "respuesta_correcta": "Disminuir velocidad y estar listo para detenerse"
+        "opciones": {
+            "disminuir-velocidad-y-estar-listo-para-detenerse": {
+                "opcion": "Disminuir velocidad y estar listo para detenerse",
+                "explicacion": "Los animales tienen comportamiento impredecible y suelen desplazarse en grupo; baja la velocidad y frena con control manteniendo tu carril."
+            },
+            "acelerar-para-pasar-rapido": {
+                "opcion": "Acelerar para pasar rápido",
+                "explicacion": "Acelerar aumenta la fuerza del impacto si el animal cruza."
+            },
+            "tocar-bocina-y-continuar": {
+                "opcion": "Tocar bocina y continuar",
+                "explicacion": "La bocina puede asustar al animal y hacerlo correr hacia tu vehículo."
+            },
+            "ignorar-el-animal": {
+                "opcion": "Ignorar el animal",
+                "explicacion": "Siempre debes reducir velocidad y estar listo para detenerte."
+            }
+        },
+        "respuesta_correcta": "disminuir-velocidad-y-estar-listo-para-detenerse"
     },
     {
+        "id": "me-94",
         "pregunta": "Si un vehículo se aproxima desde un camino sin pavimentar a un stop, ¿qué debe hacer?",
-        "opciones": [
-            "Detenerse y ceder el paso si hay tráfico",
-            "Continuar sin detenerse",
-            "Solo disminuir velocidad",
-            "Tocar bocina"
-        ],
-        "respuesta_correcta": "Detenerse y ceder el paso si hay tráfico"
+        "opciones": {
+            "detenerse-y-ceder-el-paso-si-hay-trafico": {
+                "opcion": "Detenerse y ceder el paso si hay tráfico",
+                "explicacion": "Quien llega a una señal de alto desde un camino sin pavimentar debe detenerse por completo y ceder el paso a todo el tráfico de la vía principal."
+            },
+            "continuar-sin-detenerse": {
+                "opcion": "Continuar sin detenerse",
+                "explicacion": "El alto total es obligatorio siempre."
+            },
+            "solo-disminuir-velocidad": {
+                "opcion": "Solo disminuir velocidad",
+                "explicacion": "Debes detener las ruedas por completo."
+            },
+            "tocar-bocina": {
+                "opcion": "Tocar bocina",
+                "explicacion": "La bocina no otorga derecho de paso."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-ceder-el-paso-si-hay-trafico"
     },
     {
+        "id": "me-95",
         "pregunta": "¿Qué precaución debes tomar al acercarte a un cruce de tranvía o tren?",
-        "opciones": [
-            "Reducir velocidad y mirar ambos lados",
-            "Acelerar para cruzar rápido",
-            "Solo mirar hacia adelante",
-            "Tocar bocina y pasar"
-        ],
-        "respuesta_correcta": "Reducir velocidad y mirar ambos lados"
+        "opciones": {
+            "reducir-velocidad-y-mirar-ambos-lados": {
+                "opcion": "Reducir velocidad y mirar ambos lados",
+                "explicacion": "Baja la velocidad, mira y escucha en ambas direcciones y prepárate para detenerte entre 15 y 50 pies si viene un tren."
+            },
+            "acelerar-para-cruzar-rapido": {
+                "opcion": "Acelerar para cruzar rápido",
+                "explicacion": "Acelerar sin verificar la vía férrea puede impedirte detenerte a tiempo."
+            },
+            "solo-mirar-hacia-adelante": {
+                "opcion": "Solo mirar hacia adelante",
+                "explicacion": "Los trenes pueden venir desde cualquiera de los dos sentidos."
+            },
+            "tocar-bocina-y-pasar": {
+                "opcion": "Tocar bocina y pasar",
+                "explicacion": "Debes mirar y escuchar en ambos sentidos antes de cruzar."
+            }
+        },
+        "respuesta_correcta": "reducir-velocidad-y-mirar-ambos-lados"
     },
     {
+        "id": "me-96",
         "pregunta": "¿Qué significa una señal de ‘No estacionar en días de nieve’?",
-        "opciones": [
-            "Prohibido estacionar durante la limpieza de nieve",
-            "Zona de carga",
-            "Prohibido girar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Prohibido estacionar durante la limpieza de nieve"
+        "opciones": {
+            "prohibido-estacionar-durante-la-limpieza-de-nieve": {
+                "opcion": "Prohibido estacionar durante la limpieza de nieve",
+                "explicacion": "Las señales de prohibición de estacionar en días de nieve ('Snow Ban') prohíben dejar vehículos en la calle para permitir el paso de las máquinas quitanieves."
+            },
+            "zona-de-carga": {
+                "opcion": "Zona de carga",
+                "explicacion": "Las zonas de carga usan letreros de 'Loading Zone'."
+            },
+            "prohibido-girar": {
+                "opcion": "Prohibido girar",
+                "explicacion": "Regula el estacionamiento, no los giros."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso dice 'YIELD'."
+            }
+        },
+        "respuesta_correcta": "prohibido-estacionar-durante-la-limpieza-de-nieve"
     },
     {
+        "id": "me-97",
         "pregunta": "Si tu vehículo falla en la carretera, ¿qué debes hacer primero?",
-        "opciones": [
-            "Encender luces de emergencia y mover el vehículo fuera de la vía",
-            "Quedarte dentro y esperar",
-            "Acelerar para llegar a destino",
-            "Tocar bocina continuamente"
-        ],
-        "respuesta_correcta": "Encender luces de emergencia y mover el vehículo fuera de la vía"
+        "opciones": {
+            "encender-luces-de-emergencia-y-mover-el-vehiculo-fuera-de-la-via": {
+                "opcion": "Encender luces de emergencia y mover el vehículo fuera de la vía",
+                "explicacion": "Activa las luces intermitentes de emergencia y lleva el vehículo fuera de los carriles activos hacia el arcén derecho lo más lejos posible del tráfico."
+            },
+            "quedarte-dentro-y-esperar": {
+                "opcion": "Quedarte dentro y esperar",
+                "explicacion": "Nunca dejes el vehículo detenido en un carril activo si puedes moverlo al arcén."
+            },
+            "acelerar-para-llegar-a-destino": {
+                "opcion": "Acelerar para llegar a destino",
+                "explicacion": "Conducir un vehículo averiado pone en riesgo tu seguridad."
+            },
+            "tocar-bocina-continuamente": {
+                "opcion": "Tocar bocina continuamente",
+                "explicacion": "Enciende las luces intermitentes de emergencia y oríllate fuera de la calzada."
+            }
+        },
+        "respuesta_correcta": "encender-luces-de-emergencia-y-mover-el-vehiculo-fuera-de-la-via"
     },
     {
+        "id": "me-98",
         "pregunta": "Cuando hay un semáforo con luz verde intermitente, ¿qué debes hacer?",
-        "opciones": [
-            "Proceder con precaución",
-            "Detenerse completamente",
-            "Acelerar para pasar",
-            "Ignorar la luz"
-        ],
-        "respuesta_correcta": "Proceder con precaución"
+        "opciones": {
+            "proceder-con-precaucion": {
+                "opcion": "Proceder con precaución",
+                "explicacion": "Una luz verde intermitente indica que puedes avanzar con precaución tras comprobar que el cruce esté despejado."
+            },
+            "detenerse-completamente": {
+                "opcion": "Detenerse completamente",
+                "explicacion": "Detenerse por completo aplica ante una luz roja intermitente."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Avanza con precaución, sin acelerar imprudentemente."
+            },
+            "ignorar-la-luz": {
+                "opcion": "Ignorar la luz",
+                "explicacion": "Observa siempre el tráfico transversal y los peatones."
+            }
+        },
+        "respuesta_correcta": "proceder-con-precaucion"
     },
     {
+        "id": "me-99",
         "pregunta": "¿Cuál es la acción correcta al ver una señal de tráfico con un triángulo invertido rojo y blanco?",
-        "opciones": [
-            "Detenerse completamente",
-            "Ceder el paso",
-            "Acelerar",
-            "Continuar sin detenerse"
-        ],
-        "respuesta_correcta": "Ceder el paso"
+        "opciones": {
+            "detenerse-completamente": {
+                "opcion": "Detenerse completamente",
+                "explicacion": "Detenerse siempre es obligatorio en 'STOP'; en 'Ceda el paso' solo te detienes si viene tráfico o peatones."
+            },
+            "ceder-el-paso": {
+                "opcion": "Ceder el paso",
+                "explicacion": "Un triángulo equilátero rojo y blanco con la punta hacia abajo significa CEDA EL PASO ('YIELD')."
+            },
+            "acelerar": {
+                "opcion": "Acelerar",
+                "explicacion": "Acelerar ante un ceda el paso viola el derecho de paso."
+            },
+            "continuar-sin-detenerse": {
+                "opcion": "Continuar sin detenerse",
+                "explicacion": "Debes reducir velocidad y ceder el paso si es necesario."
+            }
+        },
+        "respuesta_correcta": "ceder-el-paso"
     },
     {
+        "id": "me-100",
         "pregunta": "Si tu vehículo empieza a patinar en agua (hydroplane), ¿qué debes hacer?",
-        "opciones": [
-            "Frenar bruscamente",
-            "Sostener el volante firme y soltar el acelerador",
-            "Girar rápidamente",
-            "Acelerar para recuperar control"
-        ],
-        "respuesta_correcta": "Sostener el volante firme y soltar el acelerador"
+        "opciones": {
+            "frenar-bruscamente": {
+                "opcion": "Frenar bruscamente",
+                "explicacion": "Frenar de golpe durante el hidroplaneo bloquea las ruedas y provoca un patinazo."
+            },
+            "sostener-el-volante-firme-y-soltar-el-acelerador": {
+                "opcion": "Sostener el volante firme y soltar el acelerador",
+                "explicacion": "Levanta el pie del acelerador suavemente sin frenar bruscamente y mantén el volante firme hacia donde deseas ir hasta que las llantas recuperen contacto con el pavimento."
+            },
+            "girar-rapidamente": {
+                "opcion": "Girar rápidamente",
+                "explicacion": "Los giros bruscos hacen derrapar el vehículo al recuperar agarre."
+            },
+            "acelerar-para-recuperar-control": {
+                "opcion": "Acelerar para recuperar control",
+                "explicacion": "Acelerar mantiene las ruedas girando sobre el agua y prolonga el hidroplaneo."
+            }
+        },
+        "respuesta_correcta": "sostener-el-volante-firme-y-soltar-el-acelerador"
     },
     {
+        "id": "me-101",
         "pregunta": "¿Cuál es la velocidad máxima en autopistas interestatales de Maine a menos que se indique lo contrario?",
-        "opciones": ["65 mph", "55 mph", "70 mph", "60 mph"],
-        "respuesta_correcta": "70 mph"
+        "opciones": {
+            "65-mph": {
+                "opcion": "65 mph",
+                "explicacion": "65 mph aplica en ciertas autopistas de peaje o tramos señalizados."
+            },
+            "55-mph": {
+                "opcion": "55 mph",
+                "explicacion": "55 mph es el límite en carreteras divididas fuera de autopistas interestatales."
+            },
+            "70-mph": {
+                "opcion": "70 mph",
+                "explicacion": "En Maine, el límite máximo de velocidad en autopistas interestatales rurales (como la I-95 al norte de Augusta) es de 70 mph salvo señalización distinta."
+            },
+            "60-mph": {
+                "opcion": "60 mph",
+                "explicacion": "El límite máximo en las autopistas interestatales de Maine alcanza 70 mph donde esté autorizado."
+            }
+        },
+        "respuesta_correcta": "70-mph"
     },
     {
+        "id": "me-102",
         "pregunta": "Al aproximarte a un cruce peatonal donde hay un peatón con bastón blanco, ¿qué debes hacer?",
-        "opciones": [
-            "Disminuir velocidad y ceder el paso",
-            "Ignorarlo si no está en tu carril",
-            "Tocar bocina y continuar",
-            "Acelerar para pasar"
-        ],
-        "respuesta_correcta": "Disminuir velocidad y ceder el paso"
+        "opciones": {
+            "disminuir-velocidad-y-ceder-el-paso": {
+                "opcion": "Disminuir velocidad y ceder el paso",
+                "explicacion": "La ley otorga derecho de paso absoluto a los peatones ciegos o con discapacidad visual que lleven bastón blanco o perro guía; detente por completo y cede el paso."
+            },
+            "ignorarlo-si-no-esta-en-tu-carril": {
+                "opcion": "Ignorarlo si no está en tu carril",
+                "explicacion": "El peatón con bastón blanco tiene prioridad absoluta en todo el cruce."
+            },
+            "tocar-bocina-y-continuar": {
+                "opcion": "Tocar bocina y continuar",
+                "explicacion": "El ruido de la bocina puede desorientar o asustar a una persona ciega."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Debes detenerte por completo hasta que despeje la vía."
+            }
+        },
+        "respuesta_correcta": "disminuir-velocidad-y-ceder-el-paso"
     },
     {
+        "id": "me-103",
         "pregunta": "¿Qué indica una señal de tráfico rectangular verde con flechas blancas?",
-        "opciones": [
-            "Dirección o guía",
-            "Zona de construcción",
-            "Prohibido estacionar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Dirección o guía"
+        "opciones": {
+            "direccion-o-guia": {
+                "opcion": "Dirección o guía",
+                "explicacion": "Las señales rectangulares verdes con flechas y nombres de destinos son señales de guía que orientan sobre rutas y salidas."
+            },
+            "zona-de-construccion": {
+                "opcion": "Zona de construcción",
+                "explicacion": "Las zonas de construcción usan señales naranjas."
+            },
+            "prohibido-estacionar": {
+                "opcion": "Prohibido estacionar",
+                "explicacion": "Las prohibiciones de estacionar usan letreros rectangulares blancos."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "direccion-o-guia"
     },
     {
+        "id": "me-104",
         "pregunta": "Si un vehículo se detiene frente a ti para girar a la izquierda, ¿qué debes hacer?",
-        "opciones": [
-            "Mantener distancia y esperar",
-            "Adelantar por la derecha inmediatamente",
-            "Tocar bocina y pasar",
-            "Girar a la izquierda también"
-        ],
-        "respuesta_correcta": "Mantener distancia y esperar"
+        "opciones": {
+            "mantener-distancia-y-esperar": {
+                "opcion": "Mantener distancia y esperar",
+                "explicacion": "Reduce la velocidad y espera detrás a una distancia segura hasta que el vehículo delantero complete su giro a la izquierda."
+            },
+            "adelantar-por-la-derecha-inmediatamente": {
+                "opcion": "Adelantar por la derecha inmediatamente",
+                "explicacion": "En carreteras de un solo carril por sentido está prohibido salir al arcén para rebasar por la derecha."
+            },
+            "tocar-bocina-y-pasar": {
+                "opcion": "Tocar bocina y pasar",
+                "explicacion": "Espera con paciencia detrás del vehículo que gira."
+            },
+            "girar-a-la-izquierda-tambien": {
+                "opcion": "Girar a la izquierda también",
+                "explicacion": "Continúa tu camino una vez que el vehículo haya despejado el carril."
+            }
+        },
+        "respuesta_correcta": "mantener-distancia-y-esperar"
     },
     {
+        "id": "me-105",
         "pregunta": "Cuando manejes detrás de un tractor o vehículo lento en carretera, ¿qué debes hacer?",
-        "opciones": [
-            "Mantener distancia y adelantar solo cuando sea seguro",
-            "Adelantar sin precaución",
-            "Tocar bocina para que se mueva",
-            "Seguir a la misma velocidad"
-        ],
-        "respuesta_correcta": "Mantener distancia y adelantar solo cuando sea seguro"
+        "opciones": {
+            "mantener-distancia-y-adelantar-solo-cuando-sea-seguro": {
+                "opcion": "Mantener distancia y adelantar solo cuando sea seguro",
+                "explicacion": "Los tractores y maquinaria agrícola circulan a baja velocidad y pueden girar hacia campos sin previo aviso; mantén distancia y rebásalos solo donde esté permitido y tengas visibilidad clara."
+            },
+            "adelantar-sin-precaucion": {
+                "opcion": "Adelantar sin precaución",
+                "explicacion": "Adelantar sin visibilidad o en zona prohibida provoca choques frontales."
+            },
+            "tocar-bocina-para-que-se-mueva": {
+                "opcion": "Tocar bocina para que se mueva",
+                "explicacion": "La bocina no obliga al tractor a salir de la carretera."
+            },
+            "seguir-a-la-misma-velocidad": {
+                "opcion": "Seguir a la misma velocidad",
+                "explicacion": "Debes reducir velocidad para igualar su marcha hasta poder adelantar con seguridad."
+            }
+        },
+        "respuesta_correcta": "mantener-distancia-y-adelantar-solo-cuando-sea-seguro"
     },
     {
+        "id": "me-106",
         "pregunta": "Si un cruce de ferrocarril tiene luces intermitentes y barreras bajadas, ¿qué debes hacer?",
-        "opciones": [
-            "Detenerse y esperar a que suban las barreras",
-            "Pasar con cuidado",
-            "Solo mirar y continuar",
-            "Tocar bocina y pasar"
-        ],
-        "respuesta_correcta": "Detenerse y esperar a que suban las barreras"
+        "opciones": {
+            "detenerse-y-esperar-a-que-suban-las-barreras": {
+                "opcion": "Detenerse y esperar a que suban las barreras",
+                "explicacion": "Detente entre 15 y 50 pies del riel más cercano y espera hasta que pase el tren, se apaguen las luces rojas y suban las barreras por completo."
+            },
+            "pasar-con-cuidado": {
+                "opcion": "Pasar con cuidado",
+                "explicacion": "Rodear o cruzar barreras bajadas es ilegal y mortal."
+            },
+            "solo-mirar-y-continuar": {
+                "opcion": "Solo mirar y continuar",
+                "explicacion": "Nunca cruces las vías mientras parpadeen las luces o estén bajadas las barreras."
+            },
+            "tocar-bocina-y-pasar": {
+                "opcion": "Tocar bocina y pasar",
+                "explicacion": "El alto total es obligatorio hasta que suban las barreras."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-esperar-a-que-suban-las-barreras"
     },
     {
+        "id": "me-107",
         "pregunta": "Al girar a la derecha en una intersección con semáforo rojo, ¿cuándo es legal hacerlo en Maine?",
-        "opciones": [
-            "Después de detenerse completamente y ceder el paso a peatones y tráfico",
-            "Inmediatamente sin detenerse",
-            "Solo si no hay señal de ‘No girar en rojo’",
-            "Solo de noche"
-        ],
-        "respuesta_correcta": "Después de detenerse completamente y ceder el paso a peatones y tráfico"
+        "opciones": {
+            "despues-de-detenerse-completamente-y-ceder-el-paso-a-peatones-y-trafico": {
+                "opcion": "Después de detenerse completamente y ceder el paso a peatones y tráfico",
+                "explicacion": "En Maine está permitido girar a la derecha con luz roja tras detenerte por completo antes de la línea de pare, comprobar que no haya señal de 'No Turn on Red' y ceder el paso a peatones y vehículos."
+            },
+            "inmediatamente-sin-detenerse": {
+                "opcion": "Inmediatamente sin detenerse",
+                "explicacion": "Girar en rojo sin hacer alto total es una infracción grave."
+            },
+            "solo-si-no-hay-senal-de-no-girar-en-rojo": {
+                "opcion": "Solo si no hay señal de ‘No girar en rojo’",
+                "explicacion": "Además de no haber señal prohibitiva, es obligatorio detenerse por completo y ceder el paso."
+            },
+            "solo-de-noche": {
+                "opcion": "Solo de noche",
+                "explicacion": "La norma rige las 24 horas del día salvo señalización contraria."
+            }
+        },
+        "respuesta_correcta": "despues-de-detenerse-completamente-y-ceder-el-paso-a-peatones-y-trafico"
     },
     {
+        "id": "me-108",
         "pregunta": "¿Qué significa una línea amarilla discontinua junto a una línea amarilla continua en el centro de la carretera?",
-        "opciones": [
-            "El lado con línea discontinua puede adelantar si es seguro",
-            "No se puede adelantar en ningún lado",
-            "Zona escolar",
-            "Carril exclusivo para bicicletas"
-        ],
-        "respuesta_correcta": "El lado con línea discontinua puede adelantar si es seguro"
+        "opciones": {
+            "el-lado-con-linea-discontinua-puede-adelantar-si-es-seguro": {
+                "opcion": "El lado con línea discontinua puede adelantar si es seguro",
+                "explicacion": "Cuando hay una línea amarilla discontinua junto a una continua, únicamente los vehículos situados del lado de la línea discontinua pueden cruzarla para adelantar con visibilidad clara."
+            },
+            "no-se-puede-adelantar-en-ningun-lado": {
+                "opcion": "No se puede adelantar en ningún lado",
+                "explicacion": "El lado con línea discontinua sí tiene permitido adelantar."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las zonas escolares se indican con señales pentagonales."
+            },
+            "carril-exclusivo-para-bicicletas": {
+                "opcion": "Carril exclusivo para bicicletas",
+                "explicacion": "Los carriles de bicicletas llevan marcas blancas y símbolo de bicicleta."
+            }
+        },
+        "respuesta_correcta": "el-lado-con-linea-discontinua-puede-adelantar-si-es-seguro"
     },
     {
+        "id": "me-109",
         "pregunta": "Si tu automóvil se sobrecalienta, ¿qué debes hacer primero?",
-        "opciones": [
-            "Apagar el motor y esperar a que se enfríe",
-            "Seguir conduciendo hasta casa",
-            "Abrir el radiador mientras está caliente",
-            "Acelerar para enfriar rápido"
-        ],
-        "respuesta_correcta": "Apagar el motor y esperar a que se enfríe"
+        "opciones": {
+            "apagar-el-motor-y-esperar-a-que-se-enfrie": {
+                "opcion": "Apagar el motor y esperar a que se enfríe",
+                "explicacion": "Oríllate fuera de la carretera en un lugar seguro, apaga el motor y espera a que se enfríe antes de abrir el capó o el tapón del radiador."
+            },
+            "seguir-conduciendo-hasta-casa": {
+                "opcion": "Seguir conduciendo hasta casa",
+                "explicacion": "Conducir con el motor sobrecalentado puede fundirlo por completo."
+            },
+            "abrir-el-radiador-mientras-esta-caliente": {
+                "opcion": "Abrir el radiador mientras está caliente",
+                "explicacion": "Abrir el tapón del radiador caliente libera vapor a presión y provoca quemaduras graves."
+            },
+            "acelerar-para-enfriar-rapido": {
+                "opcion": "Acelerar para enfriar rápido",
+                "explicacion": "Acelerar aumenta aún más la temperatura del motor."
+            }
+        },
+        "respuesta_correcta": "apagar-el-motor-y-esperar-a-que-se-enfrie"
     },
     {
+        "id": "me-110",
         "pregunta": "Cuando se aproxima un semáforo con luz verde y hay tráfico cruzado obstruyendo la intersección, ¿qué debes hacer?",
-        "opciones": [
-            "Esperar hasta que la intersección esté libre",
-            "Avanzar igual",
-            "Tocar bocina y pasar",
-            "Girar a la derecha inmediatamente"
-        ],
-        "respuesta_correcta": "Esperar hasta que la intersección esté libre"
+        "opciones": {
+            "esperar-hasta-que-la-interseccion-este-libre": {
+                "opcion": "Esperar hasta que la intersección esté libre",
+                "explicacion": "No entres en una intersección (ni en un cruce ferroviario) a menos que haya espacio libre al otro lado para cruzarla por completo sin bloquear el tráfico transversal."
+            },
+            "avanzar-igual": {
+                "opcion": "Avanzar igual",
+                "explicacion": "Quedar detenido dentro del cruce bloquea el tránsito y es ilegal."
+            },
+            "tocar-bocina-y-pasar": {
+                "opcion": "Tocar bocina y pasar",
+                "explicacion": "Espera detenido antes de la línea de pare hasta que el tráfico avance."
+            },
+            "girar-a-la-derecha-inmediatamente": {
+                "opcion": "Girar a la derecha inmediatamente",
+                "explicacion": "Solo gira si estabas en el carril adecuado y es seguro hacerlo."
+            }
+        },
+        "respuesta_correcta": "esperar-hasta-que-la-interseccion-este-libre"
     },
     {
+        "id": "me-111",
         "pregunta": "Si un vehículo se acerca a tu carril desde un camino de entrada privada, ¿qué debes hacer?",
-        "opciones": [
-            "Ceder el paso si es necesario",
-            "Adelantarlo inmediatamente",
-            "Tocar bocina y seguir",
-            "Ignorarlo"
-        ],
-        "respuesta_correcta": "Ceder el paso si es necesario"
+        "opciones": {
+            "ceder-el-paso-si-es-necesario": {
+                "opcion": "Ceder el paso si es necesario",
+                "explicacion": "Aunque quien sale de una entrada privada debe ceder el paso, si ya está entrando en tu carril debes reducir velocidad y ceder espacio para evitar una colisión."
+            },
+            "adelantarlo-inmediatamente": {
+                "opcion": "Adelantarlo inmediatamente",
+                "explicacion": "Adelantar sin verificar el carril contiguo es peligroso."
+            },
+            "tocar-bocina-y-seguir": {
+                "opcion": "Tocar bocina y seguir",
+                "explicacion": "La prioridad es evitar el accidente reduciendo velocidad."
+            },
+            "ignorarlo": {
+                "opcion": "Ignorarlo",
+                "explicacion": "Debes conducir a la defensiva y reaccionar ante cualquier vehículo que se incorpore."
+            }
+        },
+        "respuesta_correcta": "ceder-el-paso-si-es-necesario"
     },
     {
+        "id": "me-112",
         "pregunta": "¿Qué indica una señal amarilla con un símbolo de resbalón de automóvil?",
-        "opciones": [
-            "Pavimento resbaladizo",
-            "Curva peligrosa",
-            "Zona escolar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Pavimento resbaladizo"
+        "opciones": {
+            "pavimento-resbaladizo": {
+                "opcion": "Pavimento resbaladizo",
+                "explicacion": "El diamante amarillo con un automóvil dejando huellas onduladas advierte que el asfalto se vuelve resbaladizo cuando está mojado; baja la velocidad."
+            },
+            "curva-peligrosa": {
+                "opcion": "Curva peligrosa",
+                "explicacion": "Las curvas se indican con flechas dobladas."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "pavimento-resbaladizo"
     },
     {
+        "id": "me-113",
         "pregunta": "Cuando manejes en una carretera con hielo negro, ¿cómo debes frenar?",
-        "opciones": [
-            "Frenar suavemente y con anticipación",
-            "Frenar bruscamente",
-            "No frenar nunca",
-            "Acelerar para pasar rápido"
-        ],
-        "respuesta_correcta": "Frenar suavemente y con anticipación"
+        "opciones": {
+            "frenar-suavemente-y-con-anticipacion": {
+                "opcion": "Frenar suavemente y con anticipación",
+                "explicacion": "Sobre hielo negro la adherencia es mínima; baja la velocidad con tiempo y frena con mucha suavidad para evitar bloquear las ruedas."
+            },
+            "frenar-bruscamente": {
+                "opcion": "Frenar bruscamente",
+                "explicacion": "Frenar de golpe sobre hielo bloquea las llantas y provoca un derrape."
+            },
+            "no-frenar-nunca": {
+                "opcion": "No frenar nunca",
+                "explicacion": "Puedes frenar con suavidad y anticipación."
+            },
+            "acelerar-para-pasar-rapido": {
+                "opcion": "Acelerar para pasar rápido",
+                "explicacion": "Acelerar sobre hielo hace patinar los neumáticos."
+            }
+        },
+        "respuesta_correcta": "frenar-suavemente-y-con-anticipacion"
     },
     {
+        "id": "me-114",
         "pregunta": "Si un semáforo tiene luz verde con flecha hacia la izquierda, ¿qué significa?",
-        "opciones": [
-            "Puedes girar a la izquierda solo",
-            "Debes detenerte",
-            "Puedes continuar recto",
-            "Ignorar la flecha"
-        ],
-        "respuesta_correcta": "Puedes girar a la izquierda solo"
+        "opciones": {
+            "puedes-girar-a-la-izquierda-solo": {
+                "opcion": "Puedes girar a la izquierda solo",
+                "explicacion": "Una flecha verde hacia la izquierda otorga giro protegido hacia la izquierda (el tráfico contrario tiene luz roja), tras comprobar que no queden peatones en el cruce."
+            },
+            "debes-detenerte": {
+                "opcion": "Debes detenerte",
+                "explicacion": "La flecha verde autoriza girar hacia la izquierda."
+            },
+            "puedes-continuar-recto": {
+                "opcion": "Puedes continuar recto",
+                "explicacion": "Una flecha verde hacia la izquierda autoriza únicamente girar a la izquierda."
+            },
+            "ignorar-la-flecha": {
+                "opcion": "Ignorar la flecha",
+                "explicacion": "La flecha verde regula el movimiento autorizado en ese carril."
+            }
+        },
+        "respuesta_correcta": "puedes-girar-a-la-izquierda-solo"
     },
     {
+        "id": "me-115",
         "pregunta": "¿Cuál es la edad mínima para conducir con licencia provisional en Maine?",
-        "opciones": ["15 años", "16 años", "17 años", "18 años"],
-        "respuesta_correcta": "16 años"
+        "opciones": {
+            "15-anos": {
+                "opcion": "15 años",
+                "explicacion": "A los 15 años se obtiene el permiso de aprendizaje ('learner's permit') en Maine."
+            },
+            "16-anos": {
+                "opcion": "16 años",
+                "explicacion": "En Maine, la edad mínima para obtener una licencia provisional ('intermediate license') es de 16 años."
+            },
+            "17-anos": {
+                "opcion": "17 años",
+                "explicacion": "A los 16 años ya se puede obtener la licencia intermedia tras cumplir los requisitos."
+            },
+            "18-anos": {
+                "opcion": "18 años",
+                "explicacion": "A los 18 años se obtiene la licencia sin restricciones de operador joven."
+            }
+        },
+        "respuesta_correcta": "16-anos"
     },
     {
+        "id": "me-116",
         "pregunta": "Si un vehículo de emergencia se aproxima por detrás, ¿qué debes hacer si estás en un cruce?",
-        "opciones": [
-            "Detenerte y esperar hasta que pase",
-            "Ignorarlo y cruzar",
-            "Acelerar para terminar de cruzar",
-            "Tocar bocina para avisar"
-        ],
-        "respuesta_correcta": "Detenerte y esperar hasta que pase"
+        "opciones": {
+            "detenerte-y-esperar-hasta-que-pase": {
+                "opcion": "Detenerte y esperar hasta que pase",
+                "explicacion": "Si ya estás dentro del cruce, despéjalo con precaución hacia la derecha y detente de inmediato hasta que pase el vehículo de emergencia."
+            },
+            "ignorarlo-y-cruzar": {
+                "opcion": "Ignorarlo y cruzar",
+                "explicacion": "Es obligatorio ceder el paso de inmediato."
+            },
+            "acelerar-para-terminar-de-cruzar": {
+                "opcion": "Acelerar para terminar de cruzar",
+                "explicacion": "Acelerar obstaculiza el paso del vehículo de emergencia."
+            },
+            "tocar-bocina-para-avisar": {
+                "opcion": "Tocar bocina para avisar",
+                "explicacion": "Debes apartarte a la derecha y detenerte."
+            }
+        },
+        "respuesta_correcta": "detenerte-y-esperar-hasta-que-pase"
     },
     {
+        "id": "me-117",
         "pregunta": "Cuando manejes detrás de un vehículo grande que hace un giro amplio, ¿qué precaución debes tomar?",
-        "opciones": [
-            "Mantener distancia y no intentar pasar por su lado",
-            "Adelantar inmediatamente",
-            "Tocar bocina para que se mueva",
-            "Girar con el vehículo grande"
-        ],
-        "respuesta_correcta": "Mantener distancia y no intentar pasar por su lado"
+        "opciones": {
+            "mantener-distancia-y-no-intentar-pasar-por-su-lado": {
+                "opcion": "Mantener distancia y no intentar pasar por su lado",
+                "explicacion": "Los camiones grandes necesitan mucho espacio lateral para girar y tienen amplios puntos ciegos; mantén distancia detrás hasta que completen su giro."
+            },
+            "adelantar-inmediatamente": {
+                "opcion": "Adelantar inmediatamente",
+                "explicacion": "Intentar rebasar a un camión mientras gira puede dejarte atrapado contra el bordillo."
+            },
+            "tocar-bocina-para-que-se-mueva": {
+                "opcion": "Tocar bocina para que se mueva",
+                "explicacion": "Espera con paciencia detrás del camión hasta que complete la maniobra."
+            },
+            "girar-con-el-vehiculo-grande": {
+                "opcion": "Girar con el vehículo grande",
+                "explicacion": "Mantén distancia detrás de él en todo momento."
+            }
+        },
+        "respuesta_correcta": "mantener-distancia-y-no-intentar-pasar-por-su-lado"
     },
     {
+        "id": "me-118",
         "pregunta": "Si un cruce peatonal está marcado y hay peatones cruzando, ¿qué debes hacer?",
-        "opciones": [
-            "Detenerte y ceder el paso",
-            "Acelerar para pasar antes",
-            "Tocar bocina y continuar",
-            "Solo reducir velocidad"
-        ],
-        "respuesta_correcta": "Detenerte y ceder el paso"
+        "opciones": {
+            "detenerte-y-ceder-el-paso": {
+                "opcion": "Detenerte y ceder el paso",
+                "explicacion": "La ley de Maine exige detenerte y ceder el paso a los peatones que cruzan dentro de un paso peatonal marcado."
+            },
+            "acelerar-para-pasar-antes": {
+                "opcion": "Acelerar para pasar antes",
+                "explicacion": "Acelerar frente a un peatón cruzando es ilegal y mortal."
+            },
+            "tocar-bocina-y-continuar": {
+                "opcion": "Tocar bocina y continuar",
+                "explicacion": "Los peatones tienen derecho de paso en los pasos peatonales."
+            },
+            "solo-reducir-velocidad": {
+                "opcion": "Solo reducir velocidad",
+                "explicacion": "Debes detenerte por completo para permitir que crucen con seguridad."
+            }
+        },
+        "respuesta_correcta": "detenerte-y-ceder-el-paso"
     },
     {
+        "id": "me-119",
         "pregunta": "¿Qué debes hacer si te acercas a un cruce con luces intermitentes rojas y no hay tren a la vista?",
-        "opciones": [
-            "Detenerse y verificar ambos lados antes de cruzar",
-            "Continuar sin detenerse",
-            "Acelerar para cruzar rápido",
-            "Tocar bocina y cruzar"
-        ],
-        "respuesta_correcta": "Detenerse y verificar ambos lados antes de cruzar"
+        "opciones": {
+            "detenerse-y-verificar-ambos-lados-antes-de-cruzar": {
+                "opcion": "Detenerse y verificar ambos lados antes de cruzar",
+                "explicacion": "Las luces rojas intermitentes en un cruce ferroviario tienen el mismo significado que una señal de PARE: detente por completo entre 15 y 50 pies y cruza solo cuando sea seguro y dejen de parpadear."
+            },
+            "continuar-sin-detenerse": {
+                "opcion": "Continuar sin detenerse",
+                "explicacion": "Cruzar con luces rojas intermitentes es ilegal y muy peligroso."
+            },
+            "acelerar-para-cruzar-rapido": {
+                "opcion": "Acelerar para cruzar rápido",
+                "explicacion": "El alto total es obligatorio."
+            },
+            "tocar-bocina-y-cruzar": {
+                "opcion": "Tocar bocina y cruzar",
+                "explicacion": "Debes detener las ruedas por completo."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-verificar-ambos-lados-antes-de-cruzar"
     },
     {
+        "id": "me-120",
         "pregunta": "Si estacionas cuesta abajo con bordillo, ¿cómo debes girar las ruedas?",
-        "opciones": [
-            "Hacia la acera",
-            "Hacia la calle",
-            "Rectas",
-            "No importa"
-        ],
-        "respuesta_correcta": "Hacia la acera"
+        "opciones": {
+            "hacia-la-acera": {
+                "opcion": "Hacia la acera",
+                "explicacion": "Al estacionar cuesta abajo con bordillo, gira las ruedas delanteras hacia la acera (bordillo) para que sirva de tope físico si fallan los frenos."
+            },
+            "hacia-la-calle": {
+                "opcion": "Hacia la calle",
+                "explicacion": "Hacia la calle se giran cuando estacionas cuesta arriba con bordillo."
+            },
+            "rectas": {
+                "opcion": "Rectas",
+                "explicacion": "Dejar las ruedas rectas permite que el auto ruede pendiente abajo sin tope."
+            },
+            "no-importa": {
+                "opcion": "No importa",
+                "explicacion": "Orientar las ruedas hacia la acera y aplicar el freno de mano son obligatorios."
+            }
+        },
+        "respuesta_correcta": "hacia-la-acera"
     },
     {
+        "id": "me-121",
         "pregunta": "Al conducir de noche en carretera rural sin iluminación, ¿qué luces debes usar?",
-        "opciones": [
-            "Luces altas",
-            "Luces bajas",
-            "Solo intermitentes",
-            "Luces traseras"
-        ],
-        "respuesta_correcta": "Luces altas"
+        "opciones": {
+            "luces-altas": {
+                "opcion": "Luces altas",
+                "explicacion": "En carreteras rurales oscuras sin alumbrado público ni tráfico cercano debes usar luces altas para ampliar tu campo visual."
+            },
+            "luces-bajas": {
+                "opcion": "Luces bajas",
+                "explicacion": "Cambia a luces bajas cuando estés a menos de 500 pies de un vehículo que viene de frente o a menos de 300 pies detrás de otro."
+            },
+            "solo-intermitentes": {
+                "opcion": "Solo intermitentes",
+                "explicacion": "Conducir solo con intermitentes es ilegal y peligroso."
+            },
+            "luces-traseras": {
+                "opcion": "Luces traseras",
+                "explicacion": "Necesitas los faros delanteros para iluminar la carretera."
+            }
+        },
+        "respuesta_correcta": "luces-altas"
     },
     {
+        "id": "me-122",
         "pregunta": "Si un semáforo tiene luz roja y amarilla juntas, ¿qué acción debes tomar?",
-        "opciones": [
-            "Detenerse y prepararse para avanzar",
-            "Proceder con precaución",
-            "Acelerar para pasar",
-            "Ignorar la luz"
-        ],
-        "respuesta_correcta": "Detenerse y prepararse para avanzar"
+        "opciones": {
+            "detenerse-y-prepararse-para-avanzar": {
+                "opcion": "Detenerse y prepararse para avanzar",
+                "explicacion": "Mientras la luz roja esté encendida debes permanecer detenido detrás de la línea de pare hasta que aparezca la luz verde."
+            },
+            "proceder-con-precaucion": {
+                "opcion": "Proceder con precaución",
+                "explicacion": "Está prohibido cruzar mientras la luz roja esté activa."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar ante una luz roja es ilegal y peligroso."
+            },
+            "ignorar-la-luz": {
+                "opcion": "Ignorar la luz",
+                "explicacion": "Debes permanecer detenido."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-prepararse-para-avanzar"
     },
     {
+        "id": "me-123",
         "pregunta": "Si un peatón está cruzando fuera del paso peatonal, ¿qué debes hacer?",
-        "opciones": [
-            "Disminuir velocidad y ceder el paso si es necesario",
-            "Ignorarlo",
-            "Tocar bocina y pasar",
-            "Acelerar para pasar primero"
-        ],
-        "respuesta_correcta": "Disminuir velocidad y ceder el paso si es necesario"
+        "opciones": {
+            "disminuir-velocidad-y-ceder-el-paso-si-es-necesario": {
+                "opcion": "Disminuir velocidad y ceder el paso si es necesario",
+                "explicacion": "Todo conductor debe ejercer el debido cuidado y detenerse para evitar atropellar a cualquier peatón en la calzada, incluso fuera de un paso peatonal marcado."
+            },
+            "ignorarlo": {
+                "opcion": "Ignorarlo",
+                "explicacion": "La seguridad peatonal prevalece siempre sobre cualquier norma."
+            },
+            "tocar-bocina-y-pasar": {
+                "opcion": "Tocar bocina y pasar",
+                "explicacion": "Debes reducir velocidad y ceder el paso si el peatón está en tu camino."
+            },
+            "acelerar-para-pasar-primero": {
+                "opcion": "Acelerar para pasar primero",
+                "explicacion": "Acelerar frente a un peatón cruzando es ilegal y mortal."
+            }
+        },
+        "respuesta_correcta": "disminuir-velocidad-y-ceder-el-paso-si-es-necesario"
     },
     {
+        "id": "me-124",
         "pregunta": "¿Qué indica una señal de límite de velocidad con fondo amarillo y letras negras?",
-        "opciones": [
-            "Límite de velocidad recomendado",
-            "Zona escolar",
-            "Prohibido girar",
-            "Ceda el paso"
-        ],
-        "respuesta_correcta": "Límite de velocidad recomendado"
+        "opciones": {
+            "limite-de-velocidad-recomendado": {
+                "opcion": "Límite de velocidad recomendado",
+                "explicacion": "Las placas amarillas con letras y números negros (como en curvas o salidas) indican la velocidad máxima recomendada para trazar ese tramo con seguridad."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales amarillas."
+            },
+            "prohibido-girar": {
+                "opcion": "Prohibido girar",
+                "explicacion": "Las prohibiciones de giro llevan círculos rojos tachados."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso es un triángulo invertido rojo y blanco."
+            }
+        },
+        "respuesta_correcta": "limite-de-velocidad-recomendado"
     },
     {
+        "id": "me-125",
         "pregunta": "Al acercarte a un cruce con visibilidad limitada, ¿qué precaución debes tomar?",
-        "opciones": [
-            "Reducir velocidad y mirar ambos lados",
-            "Acelerar para cruzar rápido",
-            "Continuar sin precaución",
-            "Tocar bocina y pasar"
-        ],
-        "respuesta_correcta": "Reducir velocidad y mirar ambos lados"
+        "opciones": {
+            "reducir-velocidad-y-mirar-ambos-lados": {
+                "opcion": "Reducir velocidad y mirar ambos lados",
+                "explicacion": "Cuando edificios, árboles o vehículos estacionados limitan la vista en un cruce, baja la velocidad y avanza despacio mirando ambos lados."
+            },
+            "acelerar-para-cruzar-rapido": {
+                "opcion": "Acelerar para cruzar rápido",
+                "explicacion": "Acelerar en un cruce ciego provoca colisiones laterales graves."
+            },
+            "continuar-sin-precaucion": {
+                "opcion": "Continuar sin precaución",
+                "explicacion": "La visibilidad reducida exige bajar la velocidad."
+            },
+            "tocar-bocina-y-pasar": {
+                "opcion": "Tocar bocina y pasar",
+                "explicacion": "Debes reducir velocidad y comprobar visualmente el cruce."
+            }
+        },
+        "respuesta_correcta": "reducir-velocidad-y-mirar-ambos-lados"
     },
     {
+        "id": "me-126",
         "pregunta": "Si un vehículo entra desde un estacionamiento, ¿quién tiene prioridad?",
-        "opciones": [
-            "El vehículo en la calle principal",
-            "El vehículo que entra del estacionamiento",
-            "Depende del tamaño del vehículo",
-            "El que vaya más rápido"
-        ],
-        "respuesta_correcta": "El vehículo en la calle principal"
+        "opciones": {
+            "el-vehiculo-en-la-calle-principal": {
+                "opcion": "El vehículo en la calle principal",
+                "explicacion": "Todo conductor que entra a la calle desde un estacionamiento, entrada privada o callejón debe detenerse y ceder el paso al tráfico que ya circula por la calle principal."
+            },
+            "el-vehiculo-que-entra-del-estacionamiento": {
+                "opcion": "El vehículo que entra del estacionamiento",
+                "explicacion": "Quien sale de un estacionamiento debe ceder el paso."
+            },
+            "depende-del-tamano-del-vehiculo": {
+                "opcion": "Depende del tamaño del vehículo",
+                "explicacion": "El tamaño del vehículo nunca determina el derecho de paso."
+            },
+            "el-que-vaya-mas-rapido": {
+                "opcion": "El que vaya más rápido",
+                "explicacion": "La velocidad nunca otorga derecho de paso."
+            }
+        },
+        "respuesta_correcta": "el-vehiculo-en-la-calle-principal"
     },
     {
+        "id": "me-127",
         "pregunta": "Cuando manejes por carretera con niebla espesa, ¿qué luces debes usar?",
-        "opciones": [
-            "Luces altas",
-            "Luces bajas y antiniebla si hay",
-            "Solo intermitentes",
-            "Luces traseras"
-        ],
-        "respuesta_correcta": "Luces bajas y antiniebla si hay"
+        "opciones": {
+            "luces-altas": {
+                "opcion": "Luces altas",
+                "explicacion": "Las luces altas se reflejan en las gotas de niebla y empeoran la visibilidad."
+            },
+            "luces-bajas-y-antiniebla-si-hay": {
+                "opcion": "Luces bajas y antiniebla si hay",
+                "explicacion": "En niebla espesa enciende las luces bajas (y las antiniebla si el vehículo dispone de ellas) y reduce la velocidad."
+            },
+            "solo-intermitentes": {
+                "opcion": "Solo intermitentes",
+                "explicacion": "Conducir solo con intermitentes es ilegal y reduce tu visibilidad."
+            },
+            "luces-traseras": {
+                "opcion": "Luces traseras",
+                "explicacion": "Las luces bajas activan automáticamente las luces traseras de posición."
+            }
+        },
+        "respuesta_correcta": "luces-bajas-y-antiniebla-si-hay"
     },
     {
+        "id": "me-128",
         "pregunta": "Si un vehículo te sigue muy cerca, ¿qué acción es más segura?",
-        "opciones": [
-            "Frenar bruscamente",
-            "Aumentar distancia del vehículo frente a ti y reducir velocidad suavemente",
-            "Acelerar para alejarte",
-            "Ignorar la situación"
-        ],
-        "respuesta_correcta": "Aumentar distancia del vehículo frente a ti y reducir velocidad suavemente"
+        "opciones": {
+            "frenar-bruscamente": {
+                "opcion": "Frenar bruscamente",
+                "explicacion": "Frenar de golpe provocará una colisión trasera."
+            },
+            "aumentar-distancia-del-vehiculo-frente-a-ti-y-reducir-velocidad-suavemente": {
+                "opcion": "Aumentar distancia del vehículo frente a ti y reducir velocidad suavemente",
+                "explicacion": "Dejar más colchón delante de ti te permite frenar con suavidad si ocurre un imprevisto y facilita que el vehículo trasero te adelante con seguridad."
+            },
+            "acelerar-para-alejarte": {
+                "opcion": "Acelerar para alejarte",
+                "explicacion": "Acelerar por encima del límite seguro aumenta el riesgo."
+            },
+            "ignorar-la-situacion": {
+                "opcion": "Ignorar la situación",
+                "explicacion": "Ampliar la distancia delantera reduce el peligro de choque por alcance."
+            }
+        },
+        "respuesta_correcta": "aumentar-distancia-del-vehiculo-frente-a-ti-y-reducir-velocidad-suavemente"
     },
     {
+        "id": "me-129",
         "pregunta": "¿Cuál es la distancia mínima de seguimiento recomendada detrás de un autobús escolar detenido?",
-        "opciones": ["5 pies", "10 pies", "20 pies", "50 pies"],
-        "respuesta_correcta": "20 pies"
+        "opciones": {
+            "5-pies": {
+                "opcion": "5 pies",
+                "explicacion": "Cinco pies es demasiado cerca y pone en riesgo a los niños."
+            },
+            "10-pies": {
+                "opcion": "10 pies",
+                "explicacion": "Diez pies es menor que el mínimo legal de 20 pies en Maine."
+            },
+            "20-pies": {
+                "opcion": "20 pies",
+                "explicacion": "En Maine debes detenerte al menos a 20 pies de distancia antes de alcanzar un autobús escolar detenido con luces rojas intermitentes."
+            },
+            "50-pies": {
+                "opcion": "50 pies",
+                "explicacion": "El mínimo legal establecido en Maine es de 20 pies."
+            }
+        },
+        "respuesta_correcta": "20-pies"
     },
     {
+        "id": "me-130",
         "pregunta": "Si un semáforo tiene luz amarilla intermitente, ¿qué debes hacer?",
-        "opciones": [
-            "Proceder con precaución",
-            "Detenerse completamente",
-            "Acelerar para pasar",
-            "Ignorar la luz"
-        ],
-        "respuesta_correcta": "Proceder con precaución"
+        "opciones": {
+            "proceder-con-precaucion": {
+                "opcion": "Proceder con precaución",
+                "explicacion": "Una luz amarilla intermitente advierte que debes reducir la velocidad, observar el tráfico transversal y avanzar con cuidado."
+            },
+            "detenerse-completamente": {
+                "opcion": "Detenerse completamente",
+                "explicacion": "Detenerse por completo aplica ante una luz roja intermitente."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar ante una señal de precaución aumenta el riesgo de accidente."
+            },
+            "ignorar-la-luz": {
+                "opcion": "Ignorar la luz",
+                "explicacion": "Siempre debes reducir velocidad y vigilar el cruce."
+            }
+        },
+        "respuesta_correcta": "proceder-con-precaucion"
     },
     {
+        "id": "me-131",
         "pregunta": "Al adelantar un ciclista en carretera, ¿qué precaución debes tomar?",
-        "opciones": [
-            "Mantener una distancia mínima de 3 pies",
-            "Adelantar muy cerca",
-            "Tocar bocina y pasar",
-            "Acelerar para pasar rápido"
-        ],
-        "respuesta_correcta": "Mantener una distancia mínima de 3 pies"
+        "opciones": {
+            "mantener-una-distancia-minima-de-3-pies": {
+                "opcion": "Mantener una distancia mínima de 3 pies",
+                "explicacion": "La ley de Maine exige mantener al menos 3 pies de separación lateral al adelantar a un ciclista."
+            },
+            "adelantar-muy-cerca": {
+                "opcion": "Adelantar muy cerca",
+                "explicacion": "Pasar a menos de 3 pies es ilegal y muy peligroso para el ciclista."
+            },
+            "tocar-bocina-y-pasar": {
+                "opcion": "Tocar bocina y pasar",
+                "explicacion": "Tocar la bocina puede asustar al ciclista y hacerlo caer."
+            },
+            "acelerar-para-pasar-rapido": {
+                "opcion": "Acelerar para pasar rápido",
+                "explicacion": "Reduce velocidad, deja al menos 3 pies y adelanta solo cuando sea seguro."
+            }
+        },
+        "respuesta_correcta": "mantener-una-distancia-minima-de-3-pies"
     },
     {
+        "id": "me-132",
         "pregunta": "Si tu vehículo queda atrapado en inundación, ¿qué debes hacer?",
-        "opciones": [
-            "Abandonar el vehículo y buscar lugar seguro",
-            "Intentar conducir a través del agua",
-            "Encender luces altas y continuar",
-            "Esperar dentro del vehículo sin moverte"
-        ],
-        "respuesta_correcta": "Abandonar el vehículo y buscar lugar seguro"
+        "opciones": {
+            "abandonar-el-vehiculo-y-buscar-lugar-seguro": {
+                "opcion": "Abandonar el vehículo y buscar lugar seguro",
+                "explicacion": "Si el agua sube alrededor del vehículo, sal de inmediato y dirígete a terreno elevado; apenas un pie de agua en movimiento puede arrastrar un automóvil."
+            },
+            "intentar-conducir-a-traves-del-agua": {
+                "opcion": "Intentar conducir a través del agua",
+                "explicacion": "Nunca intentes cruzar corrientes de agua ni zonas inundadas."
+            },
+            "encender-luces-altas-y-continuar": {
+                "opcion": "Encender luces altas y continuar",
+                "explicacion": "El agua puede apagar el motor y arrastrar el vehículo."
+            },
+            "esperar-dentro-del-vehiculo-sin-moverte": {
+                "opcion": "Esperar dentro del vehículo sin moverte",
+                "explicacion": "Si el nivel del agua sigue subiendo, permanecer dentro es mortal."
+            }
+        },
+        "respuesta_correcta": "abandonar-el-vehiculo-y-buscar-lugar-seguro"
     },
     {
+        "id": "me-133",
         "pregunta": "Cuando te acercas a un cruce peatonal sin semáforo y hay peatones, ¿qué debes hacer?",
-        "opciones": [
-            "Detenerse y ceder el paso",
-            "Acelerar para pasar primero",
-            "Tocar bocina y continuar",
-            "Solo reducir velocidad"
-        ],
-        "respuesta_correcta": "Detenerse y ceder el paso"
+        "opciones": {
+            "detenerse-y-ceder-el-paso": {
+                "opcion": "Detenerse y ceder el paso",
+                "explicacion": "La ley de Maine exige detenerte y ceder el paso a los peatones que cruzan dentro de un paso peatonal marcado o sin marcar en una intersección."
+            },
+            "acelerar-para-pasar-primero": {
+                "opcion": "Acelerar para pasar primero",
+                "explicacion": "Acelerar frente a un peatón cruzando es ilegal y mortal."
+            },
+            "tocar-bocina-y-continuar": {
+                "opcion": "Tocar bocina y continuar",
+                "explicacion": "Los peatones tienen derecho de paso en los pasos peatonales."
+            },
+            "solo-reducir-velocidad": {
+                "opcion": "Solo reducir velocidad",
+                "explicacion": "Debes detenerte por completo para permitir que crucen con seguridad."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-ceder-el-paso"
     },
     {
+        "id": "me-134",
         "pregunta": "¿Qué significa una señal con fondo blanco y letras negras con la palabra 'STOP'?",
-        "opciones": [
-            "Detenerse completamente",
-            "Ceda el paso",
-            "Continuar con precaución",
-            "Zona escolar"
-        ],
-        "respuesta_correcta": "Detenerse completamente"
+        "opciones": {
+            "detenerse-completamente": {
+                "opcion": "Detenerse completamente",
+                "explicacion": "La palabra 'STOP' exige detener el vehículo por completo antes de la línea de detención o cruce peatonal y ceder el paso antes de avanzar."
+            },
+            "ceda-el-paso": {
+                "opcion": "Ceda el paso",
+                "explicacion": "La señal de ceda el paso dice 'YIELD'."
+            },
+            "continuar-con-precaucion": {
+                "opcion": "Continuar con precaución",
+                "explicacion": "Hacer 'rolling stop' sin detener las ruedas por completo es ilegal."
+            },
+            "zona-escolar": {
+                "opcion": "Zona escolar",
+                "explicacion": "Las señales de zona escolar son pentagonales amarillas."
+            }
+        },
+        "respuesta_correcta": "detenerse-completamente"
     },
     {
+        "id": "me-135",
         "pregunta": "Si un vehículo de emergencia está detenido frente a un cruce, ¿qué debes hacer?",
-        "opciones": [
-            "Detenerse y esperar",
-            "Pasar rápidamente por la derecha",
-            "Ignorarlo",
-            "Acelerar para pasar"
-        ],
-        "respuesta_correcta": "Detenerse y esperar"
+        "opciones": {
+            "detenerse-y-esperar": {
+                "opcion": "Detenerse y esperar",
+                "explicacion": "Si un vehículo de emergencia bloquea o controla un cruce, detente a distancia segura y espera instrucciones o a que despeje la vía."
+            },
+            "pasar-rapidamente-por-la-derecha": {
+                "opcion": "Pasar rápidamente por la derecha",
+                "explicacion": "Nunca rebases rápidamente un vehículo de emergencia en servicio."
+            },
+            "ignorarlo": {
+                "opcion": "Ignorarlo",
+                "explicacion": "Debes respetar los vehículos de emergencia y a su personal."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar cerca de una escena de emergencia es ilegal y peligroso."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-esperar"
     },
     {
+        "id": "me-136",
         "pregunta": "Al estacionar paralelamente en la calle, ¿qué distancia máxima debes dejar del bordillo?",
-        "opciones": ["12 pulgadas", "18 pulgadas", "24 pulgadas", "6 pulgadas"],
-        "respuesta_correcta": "12 pulgadas"
+        "opciones": {
+            "12-pulgadas": {
+                "opcion": "12 pulgadas",
+                "explicacion": "En Maine, al estacionar en paralelo junto a una acera, las ruedas del lado del bordillo deben quedar a no más de 12 pulgadas (1 pie) del borde."
+            },
+            "18-pulgadas": {
+                "opcion": "18 pulgadas",
+                "explicacion": "Dieciocho pulgadas excede el límite legal de 12 pulgadas en Maine."
+            },
+            "24-pulgadas": {
+                "opcion": "24 pulgadas",
+                "explicacion": "Dejar el vehículo a 2 pies del bordillo obstruye el carril de circulación."
+            },
+            "6-pulgadas": {
+                "opcion": "6 pulgadas",
+                "explicacion": "El máximo legal permitido en Maine es de 12 pulgadas."
+            }
+        },
+        "respuesta_correcta": "12-pulgadas"
     },
     {
+        "id": "me-137",
         "pregunta": "Si ves una señal con la palabra 'Yield', ¿qué debes hacer?",
-        "opciones": [
-            "Disminuir velocidad y ceder el paso si es necesario",
-            "Detenerse completamente siempre",
-            "Acelerar para pasar",
-            "Ignorar la señal"
-        ],
-        "respuesta_correcta": "Disminuir velocidad y ceder el paso si es necesario"
+        "opciones": {
+            "disminuir-velocidad-y-ceder-el-paso-si-es-necesario": {
+                "opcion": "Disminuir velocidad y ceder el paso si es necesario",
+                "explicacion": "La señal 'Yield' exige bajar la velocidad, revisar el cruce y detenerte si es necesario para dar prioridad al tráfico y peatones."
+            },
+            "detenerse-completamente-siempre": {
+                "opcion": "Detenerse completamente siempre",
+                "explicacion": "Solo te detienes en 'Yield' si viene tráfico o peatones."
+            },
+            "acelerar-para-pasar": {
+                "opcion": "Acelerar para pasar",
+                "explicacion": "Acelerar ante un ceda el paso viola el derecho de paso."
+            },
+            "ignorar-la-senal": {
+                "opcion": "Ignorar la señal",
+                "explicacion": "Siempre debes reducir velocidad y verificar que el cruce esté despejado."
+            }
+        },
+        "respuesta_correcta": "disminuir-velocidad-y-ceder-el-paso-si-es-necesario"
     },
     {
+        "id": "me-138",
         "pregunta": "Si un ciclista cruza frente a ti en una intersección, ¿qué debes hacer?",
-        "opciones": [
-            "Detenerse y ceder el paso",
-            "Acelerar para pasar primero",
-            "Tocar bocina y continuar",
-            "Solo reducir velocidad"
-        ],
-        "respuesta_correcta": "Detenerse y ceder el paso"
+        "opciones": {
+            "detenerse-y-ceder-el-paso": {
+                "opcion": "Detenerse y ceder el paso",
+                "explicacion": "Los ciclistas tienen los mismos derechos que los vehículos y peatones en los cruces; detente y cede el paso hasta que despeje la intersección."
+            },
+            "acelerar-para-pasar-primero": {
+                "opcion": "Acelerar para pasar primero",
+                "explicacion": "Acelerar frente a un ciclista que cruza es peligroso e ilegal."
+            },
+            "tocar-bocina-y-continuar": {
+                "opcion": "Tocar bocina y continuar",
+                "explicacion": "Los ciclistas tienen derecho de paso en el cruce."
+            },
+            "solo-reducir-velocidad": {
+                "opcion": "Solo reducir velocidad",
+                "explicacion": "Debes detenerte para cederle el paso."
+            }
+        },
+        "respuesta_correcta": "detenerse-y-ceder-el-paso"
     }
 ]
